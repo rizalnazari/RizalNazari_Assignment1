@@ -1,0 +1,172 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-01-20T14:50:37Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4395634098",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Layur",
+        "network": "Trans Semarang;Trans Jateng",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.422087,
+          -6.968254
+        ]
+      },
+      "id": "node/4395634098"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4593933813",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Stasiun Tawang",
+        "network": "Trans Semarang;Trans Jateng",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4270462,
+          -6.9654463
+        ]
+      },
+      "id": "node/4593933813"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12062872886",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Agus Salim",
+        "network": "Trans Semarang;Trans Jateng",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4269227,
+          -6.971163
+        ]
+      },
+      "id": "node/12062872886"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12062872893",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "RS Panti Wilasa Dr. Cipto",
+        "network": "Trans Semarang;Trans Jateng",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4346776,
+          -6.9742773
+        ]
+      },
+      "id": "node/12062872893"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12062872900",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Pengapon",
+        "network": "Trans Semarang;Trans Jateng",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4349351,
+          -6.9620089
+        ]
+      },
+      "id": "node/12062872900"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12062872902",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "KAI Terrace",
+        "network": "Trans Semarang;Trans Jateng",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4298577,
+          -6.9647219
+        ]
+      },
+      "id": "node/12062872902"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12062872905",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Damri",
+        "network": "Trans Semarang;Trans Jateng",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4250149,
+          -6.9674988
+        ]
+      },
+      "id": "node/12062872905"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12165656405",
+        "ele": "2",
+        "name": "Semarang Tawang Bank Jateng",
+        "network": "KAI",
+        "network:wikidata": "Q2745027",
+        "operator": "PT Kereta Api Indonesia",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "SMT",
+        "source": "HOT_InAWARESurvey_2018",
+        "train": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q2836773",
+        "wikipedia": "id:Stasiun Semarang Tawang"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4276912,
+          -6.9641688
+        ]
+      },
+      "id": "node/12165656405"
+    }
+  ]
+}

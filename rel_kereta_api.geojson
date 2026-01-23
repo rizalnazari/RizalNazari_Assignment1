@@ -1,0 +1,7760 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-01-22T13:52:58Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/23797899",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4019867,
+            -6.9774838
+          ],
+          [
+            110.4020265,
+            -6.9774805
+          ],
+          [
+            110.4033883,
+            -6.9773769
+          ],
+          [
+            110.4052333,
+            -6.9772214
+          ],
+          [
+            110.4068926,
+            -6.9770882
+          ],
+          [
+            110.4071118,
+            -6.9770568
+          ],
+          [
+            110.4075661,
+            -6.9769775
+          ],
+          [
+            110.4082182,
+            -6.976826
+          ],
+          [
+            110.4084822,
+            -6.9767289
+          ],
+          [
+            110.4088573,
+            -6.9766003
+          ],
+          [
+            110.4092621,
+            -6.9764466
+          ],
+          [
+            110.4097675,
+            -6.9762085
+          ],
+          [
+            110.4099866,
+            -6.9760944
+          ],
+          [
+            110.4102619,
+            -6.975944
+          ],
+          [
+            110.4107312,
+            -6.9756546
+          ],
+          [
+            110.4111841,
+            -6.9753287
+          ],
+          [
+            110.4112315,
+            -6.9752911
+          ],
+          [
+            110.4112692,
+            -6.9752622
+          ],
+          [
+            110.4125373,
+            -6.974312
+          ]
+        ]
+      },
+      "id": "way/23797899"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/83299513",
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1067",
+        "layer": "1",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4949604,
+            -7.0015661
+          ],
+          [
+            110.494649,
+            -7.0012828
+          ]
+        ]
+      },
+      "id": "way/83299513"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/83303275",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.5071935,
+            -7.0124936
+          ],
+          [
+            110.5051695,
+            -7.0106825
+          ],
+          [
+            110.4980902,
+            -7.0043752
+          ],
+          [
+            110.4962946,
+            -7.0027684
+          ],
+          [
+            110.4953211,
+            -7.0018825
+          ],
+          [
+            110.4949604,
+            -7.0015661
+          ]
+        ]
+      },
+      "id": "way/83303275"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/93790086",
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1067",
+        "layer": "1",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4011132,
+            -6.9775444
+          ],
+          [
+            110.4019867,
+            -6.9774838
+          ]
+        ]
+      },
+      "id": "way/93790086"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/110156514",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "source": "HOT_InAWARESurvey_2018",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.3590123,
+            -6.979312
+          ],
+          [
+            110.3569935,
+            -6.978696
+          ],
+          [
+            110.354879,
+            -6.9780609
+          ],
+          [
+            110.3522879,
+            -6.9772945
+          ],
+          [
+            110.3509201,
+            -6.9769033
+          ],
+          [
+            110.349118,
+            -6.9763413
+          ],
+          [
+            110.3476865,
+            -6.9758992
+          ],
+          [
+            110.3462521,
+            -6.9754754
+          ],
+          [
+            110.3447922,
+            -6.9750557
+          ],
+          [
+            110.3445228,
+            -6.9749951
+          ],
+          [
+            110.3438029,
+            -6.9748558
+          ],
+          [
+            110.3432086,
+            -6.974789
+          ],
+          [
+            110.3424573,
+            -6.9747523
+          ],
+          [
+            110.3402741,
+            -6.9747155
+          ],
+          [
+            110.3395949,
+            -6.9747198
+          ],
+          [
+            110.3384429,
+            -6.9747717
+          ],
+          [
+            110.3373174,
+            -6.9748656
+          ],
+          [
+            110.3369873,
+            -6.9748986
+          ],
+          [
+            110.3366579,
+            -6.9749392
+          ],
+          [
+            110.3363032,
+            -6.9749961
+          ],
+          [
+            110.3327577,
+            -6.975654
+          ]
+        ]
+      },
+      "id": "way/110156514"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/110163882",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "90",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "source": "HOT_InAWARESurvey_2018",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4413026,
+            -6.9553039
+          ],
+          [
+            110.4413554,
+            -6.9552975
+          ],
+          [
+            110.4415168,
+            -6.9552869
+          ],
+          [
+            110.4416574,
+            -6.9552814
+          ],
+          [
+            110.4418268,
+            -6.9552839
+          ],
+          [
+            110.4420407,
+            -6.9552856
+          ],
+          [
+            110.4422417,
+            -6.9552985
+          ],
+          [
+            110.4425172,
+            -6.9553303
+          ],
+          [
+            110.4427612,
+            -6.9553779
+          ],
+          [
+            110.4429289,
+            -6.9554185
+          ],
+          [
+            110.4432169,
+            -6.9555023
+          ],
+          [
+            110.4434971,
+            -6.9556022
+          ],
+          [
+            110.4436625,
+            -6.9556716
+          ],
+          [
+            110.4437901,
+            -6.9557319
+          ],
+          [
+            110.4440549,
+            -6.9558688
+          ],
+          [
+            110.4443079,
+            -6.9560291
+          ],
+          [
+            110.4446498,
+            -6.9562619
+          ],
+          [
+            110.4456615,
+            -6.9570843
+          ]
+        ]
+      },
+      "id": "way/110163882"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/110163889",
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1067",
+        "layer": "1",
+        "maxspeed": "50",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4225983,
+            -6.9678766
+          ],
+          [
+            110.422808,
+            -6.9677254
+          ]
+        ]
+      },
+      "id": "way/110163889"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/110163905",
+        "electrified": "no",
+        "gauge": "1067",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "railway:track_ref": "4",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4264412,
+            -6.9651949
+          ],
+          [
+            110.4272177,
+            -6.9645378
+          ],
+          [
+            110.4278399,
+            -6.9640158
+          ]
+        ]
+      },
+      "id": "way/110163905"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/110163907",
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1067",
+        "layer": "1",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4388512,
+            -6.955789
+          ],
+          [
+            110.4391899,
+            -6.9556737
+          ]
+        ]
+      },
+      "id": "way/110163907"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/110163909",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4391899,
+            -6.9556737
+          ],
+          [
+            110.4394414,
+            -6.9555891
+          ],
+          [
+            110.4396865,
+            -6.955516
+          ],
+          [
+            110.439908,
+            -6.955471
+          ],
+          [
+            110.4401253,
+            -6.955435
+          ],
+          [
+            110.4405967,
+            -6.9553756
+          ],
+          [
+            110.4406376,
+            -6.9553722
+          ]
+        ]
+      },
+      "id": "way/110163909"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/110163921",
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1067",
+        "layer": "1",
+        "maxspeed": "90",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "source": "HOT_InAWARESurvey_2018",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4406376,
+            -6.9553722
+          ],
+          [
+            110.4413026,
+            -6.9553039
+          ]
+        ]
+      },
+      "id": "way/110163921"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/353133729",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "railway:track_ref": "1",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4160205,
+            -6.9719093
+          ],
+          [
+            110.4141818,
+            -6.973293
+          ]
+        ]
+      },
+      "id": "way/353133729"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/354447662",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "railway:track_ref": "6",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4296248,
+            -6.9613947
+          ],
+          [
+            110.4295923,
+            -6.9616769
+          ],
+          [
+            110.4295627,
+            -6.9618377
+          ],
+          [
+            110.4295224,
+            -6.9619757
+          ],
+          [
+            110.4294591,
+            -6.9621397
+          ],
+          [
+            110.4293641,
+            -6.9623391
+          ],
+          [
+            110.4292543,
+            -6.9625291
+          ],
+          [
+            110.4291509,
+            -6.9626773
+          ],
+          [
+            110.4290172,
+            -6.9628336
+          ],
+          [
+            110.428847,
+            -6.9630039
+          ],
+          [
+            110.4271272,
+            -6.9644537
+          ],
+          [
+            110.4267477,
+            -6.9648387
+          ]
+        ]
+      },
+      "id": "way/354447662"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/354447664",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4328812,
+            -6.9577729
+          ],
+          [
+            110.4338928,
+            -6.9574857
+          ],
+          [
+            110.4364791,
+            -6.9566053
+          ],
+          [
+            110.4386723,
+            -6.9558506
+          ],
+          [
+            110.4388512,
+            -6.955789
+          ]
+        ]
+      },
+      "id": "way/354447664"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/512591536",
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1067",
+        "layer": "1",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4019759,
+            -6.9774068
+          ],
+          [
+            110.4011041,
+            -6.9774772
+          ]
+        ]
+      },
+      "id": "way/512591536"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/512591537",
+        "electrified": "no",
+        "gauge": "1067",
+        "name": "Segitiga Pembalik Semarang Poncol",
+        "railway": "rail",
+        "service": "wye"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4102225,
+            -6.9727454
+          ],
+          [
+            110.4105109,
+            -6.9730853
+          ],
+          [
+            110.410605,
+            -6.9731927
+          ],
+          [
+            110.4108339,
+            -6.9734414
+          ],
+          [
+            110.4108981,
+            -6.9735084
+          ],
+          [
+            110.4109367,
+            -6.9735387
+          ],
+          [
+            110.4109779,
+            -6.973571
+          ],
+          [
+            110.4111696,
+            -6.973702
+          ],
+          [
+            110.4113404,
+            -6.9738058
+          ],
+          [
+            110.4114156,
+            -6.973841
+          ],
+          [
+            110.4114974,
+            -6.9738719
+          ],
+          [
+            110.4116306,
+            -6.9739215
+          ],
+          [
+            110.4117423,
+            -6.9739535
+          ],
+          [
+            110.4118701,
+            -6.9739901
+          ],
+          [
+            110.4120397,
+            -6.9740219
+          ],
+          [
+            110.41221,
+            -6.9740384
+          ],
+          [
+            110.412388,
+            -6.9740268
+          ],
+          [
+            110.4125023,
+            -6.9740115
+          ],
+          [
+            110.4125617,
+            -6.9739979
+          ],
+          [
+            110.4126401,
+            -6.9739794
+          ],
+          [
+            110.4128317,
+            -6.9739187
+          ],
+          [
+            110.4129507,
+            -6.9738621
+          ],
+          [
+            110.4131722,
+            -6.9737256
+          ]
+        ]
+      },
+      "id": "way/512591537"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/512591538",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "railway:track_ref": "2",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4135445,
+            -6.9737088
+          ],
+          [
+            110.4137491,
+            -6.9735706
+          ],
+          [
+            110.4138603,
+            -6.9734921
+          ],
+          [
+            110.4140427,
+            -6.9733546
+          ],
+          [
+            110.4160396,
+            -6.9718487
+          ],
+          [
+            110.4162812,
+            -6.9716676
+          ],
+          [
+            110.4164744,
+            -6.9715148
+          ],
+          [
+            110.4167532,
+            -6.9712692
+          ]
+        ]
+      },
+      "id": "way/512591538"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/512591539",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "railway:track_ref": "6",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4137727,
+            -6.9732838
+          ],
+          [
+            110.4170863,
+            -6.970796
+          ]
+        ]
+      },
+      "id": "way/512591539"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/512591540",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "railway:track_ref": "7",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.416619,
+            -6.9711004
+          ],
+          [
+            110.4163213,
+            -6.9713124
+          ],
+          [
+            110.416036,
+            -6.9715244
+          ],
+          [
+            110.4141801,
+            -6.9729263
+          ]
+        ]
+      },
+      "id": "way/512591540"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/512591541",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "spur"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4157422,
+            -6.9715598
+          ],
+          [
+            110.415982,
+            -6.9713195
+          ],
+          [
+            110.4160705,
+            -6.9712408
+          ],
+          [
+            110.4173063,
+            -6.9703184
+          ],
+          [
+            110.4174372,
+            -6.9702186
+          ],
+          [
+            110.4175141,
+            -6.9701481
+          ],
+          [
+            110.4175791,
+            -6.9700735
+          ],
+          [
+            110.417852,
+            -6.9696752
+          ],
+          [
+            110.4179475,
+            -6.9695636
+          ],
+          [
+            110.4180514,
+            -6.969463
+          ],
+          [
+            110.4181697,
+            -6.9693641
+          ],
+          [
+            110.4187121,
+            -6.9689598
+          ]
+        ]
+      },
+      "id": "way/512591541"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/512591542",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "railway:track_ref": "8",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4141801,
+            -6.9729263
+          ],
+          [
+            110.4143431,
+            -6.9727747
+          ],
+          [
+            110.4144365,
+            -6.9726902
+          ],
+          [
+            110.4145228,
+            -6.9726145
+          ],
+          [
+            110.4157617,
+            -6.9716621
+          ],
+          [
+            110.4159585,
+            -6.9715228
+          ],
+          [
+            110.4163035,
+            -6.9712967
+          ]
+        ]
+      },
+      "id": "way/512591542"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/512591544",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "yard"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4153987,
+            -6.9718897
+          ],
+          [
+            110.4156236,
+            -6.9717086
+          ],
+          [
+            110.4157423,
+            -6.9716194
+          ],
+          [
+            110.4158383,
+            -6.9715606
+          ],
+          [
+            110.4163035,
+            -6.9712967
+          ]
+        ]
+      },
+      "id": "way/512591544"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/512591545",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "railway:track_ref": "3",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4139666,
+            -6.9733128
+          ],
+          [
+            110.4160082,
+            -6.9717743
+          ]
+        ]
+      },
+      "id": "way/512591545"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/512591546",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "spur"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4153987,
+            -6.9718897
+          ],
+          [
+            110.4155633,
+            -6.9717274
+          ],
+          [
+            110.4157422,
+            -6.9715598
+          ],
+          [
+            110.416118,
+            -6.9712472
+          ],
+          [
+            110.4166946,
+            -6.9708114
+          ],
+          [
+            110.4169075,
+            -6.9706519
+          ],
+          [
+            110.4173396,
+            -6.9703487
+          ],
+          [
+            110.417445,
+            -6.9702652
+          ],
+          [
+            110.4175493,
+            -6.9701595
+          ],
+          [
+            110.4176419,
+            -6.9700433
+          ],
+          [
+            110.4178974,
+            -6.9696756
+          ],
+          [
+            110.4179826,
+            -6.9695774
+          ],
+          [
+            110.418056,
+            -6.9695023
+          ],
+          [
+            110.4181401,
+            -6.9694316
+          ],
+          [
+            110.4187341,
+            -6.9689931
+          ]
+        ]
+      },
+      "id": "way/512591546"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/512591547",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "yard"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4171784,
+            -6.9707253
+          ],
+          [
+            110.4177296,
+            -6.9703097
+          ],
+          [
+            110.4191946,
+            -6.9692141
+          ],
+          [
+            110.4195167,
+            -6.9689728
+          ]
+        ]
+      },
+      "id": "way/512591547"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/512591548",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4118926,
+            -6.9747402
+          ],
+          [
+            110.4118532,
+            -6.9747733
+          ],
+          [
+            110.4112055,
+            -6.9752554
+          ],
+          [
+            110.4111468,
+            -6.9752999
+          ],
+          [
+            110.4106756,
+            -6.9756335
+          ],
+          [
+            110.4102531,
+            -6.9758946
+          ],
+          [
+            110.4099617,
+            -6.9760582
+          ],
+          [
+            110.4097459,
+            -6.9761743
+          ],
+          [
+            110.4092527,
+            -6.9764024
+          ],
+          [
+            110.4088234,
+            -6.9765669
+          ],
+          [
+            110.4085051,
+            -6.9766803
+          ],
+          [
+            110.4081898,
+            -6.9767831
+          ],
+          [
+            110.407558,
+            -6.9769307
+          ],
+          [
+            110.4071069,
+            -6.9770182
+          ],
+          [
+            110.4068874,
+            -6.9770511
+          ],
+          [
+            110.4052344,
+            -6.9771869
+          ],
+          [
+            110.4033647,
+            -6.9773224
+          ],
+          [
+            110.4020224,
+            -6.9774026
+          ],
+          [
+            110.4019759,
+            -6.9774068
+          ]
+        ]
+      },
+      "id": "way/512591548"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/512591549",
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1067",
+        "layer": "1",
+        "maxspeed": "50",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4227585,
+            -6.9677004
+          ],
+          [
+            110.4225265,
+            -6.9678667
+          ]
+        ]
+      },
+      "id": "way/512591549"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/512591550",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "railway:track_ref": "2",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4259779,
+            -6.965622
+          ],
+          [
+            110.4262636,
+            -6.9654455
+          ],
+          [
+            110.4264279,
+            -6.9653351
+          ],
+          [
+            110.4265907,
+            -6.9652208
+          ],
+          [
+            110.4272263,
+            -6.964688
+          ],
+          [
+            110.4288605,
+            -6.9633045
+          ],
+          [
+            110.4289328,
+            -6.9632414
+          ],
+          [
+            110.4291154,
+            -6.963038
+          ],
+          [
+            110.4292174,
+            -6.9628976
+          ],
+          [
+            110.4292635,
+            -6.962818
+          ]
+        ]
+      },
+      "id": "way/512591550"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/512591551",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4388364,
+            -6.9557477
+          ],
+          [
+            110.4376757,
+            -6.9561472
+          ],
+          [
+            110.4364625,
+            -6.9565613
+          ],
+          [
+            110.4345781,
+            -6.9572092
+          ],
+          [
+            110.4340067,
+            -6.9573893
+          ],
+          [
+            110.4335888,
+            -6.9575137
+          ]
+        ]
+      },
+      "id": "way/512591551"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/512593120",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "yard"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4163435,
+            -6.9716644
+          ],
+          [
+            110.4167479,
+            -6.9713475
+          ],
+          [
+            110.4169541,
+            -6.9711988
+          ],
+          [
+            110.4171484,
+            -6.9710864
+          ],
+          [
+            110.4175807,
+            -6.9708797
+          ],
+          [
+            110.4176645,
+            -6.9708303
+          ],
+          [
+            110.4177485,
+            -6.9707713
+          ],
+          [
+            110.4179591,
+            -6.9706021
+          ],
+          [
+            110.4181248,
+            -6.9704492
+          ],
+          [
+            110.4183635,
+            -6.9702641
+          ],
+          [
+            110.4185497,
+            -6.9701378
+          ]
+        ]
+      },
+      "id": "way/512593120"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/512593121",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "yard"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4177485,
+            -6.9707713
+          ],
+          [
+            110.417986,
+            -6.9706324
+          ],
+          [
+            110.4181608,
+            -6.9705547
+          ],
+          [
+            110.4183348,
+            -6.9704779
+          ]
+        ]
+      },
+      "id": "way/512593121"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/512593125",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "yard"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4170504,
+            -6.9709909
+          ],
+          [
+            110.4172996,
+            -6.9707972
+          ],
+          [
+            110.4174116,
+            -6.9707103
+          ],
+          [
+            110.4175487,
+            -6.9706022
+          ],
+          [
+            110.4179483,
+            -6.9703025
+          ],
+          [
+            110.4182197,
+            -6.9701107
+          ],
+          [
+            110.4183996,
+            -6.9699768
+          ],
+          [
+            110.4185154,
+            -6.9699092
+          ],
+          [
+            110.4186782,
+            -6.9698362
+          ]
+        ]
+      },
+      "id": "way/512593125"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/512593127",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "yard",
+        "tunnel": "covered"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4193037,
+            -6.9696104
+          ],
+          [
+            110.4184746,
+            -6.9699781
+          ]
+        ]
+      },
+      "id": "way/512593127"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/512593129",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "yard"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4185091,
+            -6.9700566
+          ],
+          [
+            110.418446,
+            -6.9700834
+          ],
+          [
+            110.4181517,
+            -6.9702239
+          ],
+          [
+            110.4179408,
+            -6.9703439
+          ],
+          [
+            110.4175487,
+            -6.9706022
+          ]
+        ]
+      },
+      "id": "way/512593129"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/512593130",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "yard"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4174711,
+            -6.9707076
+          ],
+          [
+            110.4176056,
+            -6.9706408
+          ],
+          [
+            110.4179563,
+            -6.9704719
+          ],
+          [
+            110.4182312,
+            -6.9702998
+          ],
+          [
+            110.418469,
+            -6.9701205
+          ],
+          [
+            110.4185223,
+            -6.9700834
+          ]
+        ]
+      },
+      "id": "way/512593130"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/512593132",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "yard"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4179563,
+            -6.9704719
+          ],
+          [
+            110.4180988,
+            -6.9704065
+          ],
+          [
+            110.4182449,
+            -6.970332
+          ],
+          [
+            110.4183635,
+            -6.9702641
+          ]
+        ]
+      },
+      "id": "way/512593132"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/512593133",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "yard"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4174116,
+            -6.9707103
+          ],
+          [
+            110.418469,
+            -6.9701205
+          ]
+        ]
+      },
+      "id": "way/512593133"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/552014677",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.472943,
+            -6.981952
+          ],
+          [
+            110.4722457,
+            -6.9813309
+          ],
+          [
+            110.4691439,
+            -6.9785655
+          ],
+          [
+            110.4645174,
+            -6.974437
+          ],
+          [
+            110.464119,
+            -6.9740849
+          ],
+          [
+            110.4624601,
+            -6.9725976
+          ],
+          [
+            110.4609947,
+            -6.9712844
+          ],
+          [
+            110.4605882,
+            -6.9709169
+          ],
+          [
+            110.4580377,
+            -6.9686491
+          ],
+          [
+            110.4568256,
+            -6.9675704
+          ],
+          [
+            110.4558194,
+            -6.9666591
+          ],
+          [
+            110.4535485,
+            -6.9646426
+          ],
+          [
+            110.4510476,
+            -6.9623199
+          ],
+          [
+            110.450086,
+            -6.9614689
+          ],
+          [
+            110.4498283,
+            -6.9612454
+          ]
+        ]
+      },
+      "id": "way/552014677"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/559051359",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4011041,
+            -6.9774772
+          ],
+          [
+            110.4010434,
+            -6.9774833
+          ],
+          [
+            110.4009464,
+            -6.9774914
+          ],
+          [
+            110.3988784,
+            -6.9776603
+          ],
+          [
+            110.3947954,
+            -6.9781275
+          ]
+        ]
+      },
+      "id": "way/559051359"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/559051360",
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1067",
+        "layer": "1",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.3762222,
+            -6.9802791
+          ],
+          [
+            110.3759784,
+            -6.9803028
+          ]
+        ]
+      },
+      "id": "way/559051360"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/559051361",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.3947982,
+            -6.9781921
+          ],
+          [
+            110.3988773,
+            -6.9777309
+          ],
+          [
+            110.4009507,
+            -6.9775595
+          ],
+          [
+            110.4010459,
+            -6.9775514
+          ],
+          [
+            110.4011132,
+            -6.9775444
+          ]
+        ]
+      },
+      "id": "way/559051361"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/559051362",
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1067",
+        "layer": "1",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.3759654,
+            -6.9803622
+          ],
+          [
+            110.3762324,
+            -6.9803352
+          ]
+        ]
+      },
+      "id": "way/559051362"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/559368480",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "yard",
+        "tunnel": "covered"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4137406,
+            -6.9732256
+          ],
+          [
+            110.4132546,
+            -6.9735788
+          ]
+        ]
+      },
+      "id": "way/559368480"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/559368481",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "yard",
+        "tunnel": "covered"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4132128,
+            -6.9735242
+          ],
+          [
+            110.4137013,
+            -6.9731746
+          ]
+        ]
+      },
+      "id": "way/559368481"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/561490596",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "yard",
+        "tunnel": "covered"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4186255,
+            -6.9700115
+          ],
+          [
+            110.4193381,
+            -6.9696953
+          ]
+        ]
+      },
+      "id": "way/561490596"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/561490641",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "yard"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4144893,
+            -6.9725911
+          ],
+          [
+            110.4142482,
+            -6.9727916
+          ],
+          [
+            110.4140801,
+            -6.9729456
+          ],
+          [
+            110.4138934,
+            -6.9731058
+          ],
+          [
+            110.4137406,
+            -6.9732256
+          ]
+        ]
+      },
+      "id": "way/561490641"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/563512743",
+        "electrified": "no",
+        "gauge": "1067",
+        "name": "Segitiga Pembalik Semarang Poncol",
+        "railway": "rail",
+        "service": "wye"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.410605,
+            -6.9731927
+          ],
+          [
+            110.4106795,
+            -6.9733149
+          ],
+          [
+            110.4108109,
+            -6.9735017
+          ],
+          [
+            110.410861,
+            -6.973573
+          ],
+          [
+            110.4109461,
+            -6.9736934
+          ],
+          [
+            110.4110426,
+            -6.9738165
+          ],
+          [
+            110.4110678,
+            -6.973879
+          ],
+          [
+            110.4111078,
+            -6.9739666
+          ],
+          [
+            110.4111454,
+            -6.9740638
+          ],
+          [
+            110.4111837,
+            -6.9741915
+          ],
+          [
+            110.4112171,
+            -6.9743798
+          ],
+          [
+            110.4112292,
+            -6.9745212
+          ],
+          [
+            110.4112241,
+            -6.9746545
+          ],
+          [
+            110.4112137,
+            -6.9747464
+          ],
+          [
+            110.4111412,
+            -6.9749846
+          ],
+          [
+            110.4110942,
+            -6.9750894
+          ],
+          [
+            110.4110147,
+            -6.9752225
+          ],
+          [
+            110.4109514,
+            -6.9753047
+          ],
+          [
+            110.4108936,
+            -6.9753667
+          ],
+          [
+            110.4107327,
+            -6.9755302
+          ]
+        ]
+      },
+      "id": "way/563512743"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/565193878",
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1067",
+        "layer": "1",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.3888369,
+            -6.9788647
+          ],
+          [
+            110.3889359,
+            -6.9788536
+          ]
+        ]
+      },
+      "id": "way/565193878"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/565193879",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.3781243,
+            -6.9801239
+          ],
+          [
+            110.3798673,
+            -6.9799298
+          ],
+          [
+            110.3801977,
+            -6.9798893
+          ],
+          [
+            110.3842507,
+            -6.9794361
+          ]
+        ]
+      },
+      "id": "way/565193879"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/565193880",
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1067",
+        "layer": "1",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.3889345,
+            -6.9787991
+          ],
+          [
+            110.3888245,
+            -6.978812
+          ]
+        ]
+      },
+      "id": "way/565193880"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/565193881",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.3842628,
+            -6.9793784
+          ],
+          [
+            110.380202,
+            -6.9798358
+          ],
+          [
+            110.3798492,
+            -6.9798733
+          ],
+          [
+            110.3780998,
+            -6.9800725
+          ]
+        ]
+      },
+      "id": "way/565193881"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/573498132",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "90",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "source": "HOT_InAWARESurvey_2018",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4457893,
+            -6.9571897
+          ],
+          [
+            110.4459422,
+            -6.9573131
+          ],
+          [
+            110.4462456,
+            -6.9575849
+          ],
+          [
+            110.4465532,
+            -6.9579031
+          ],
+          [
+            110.4468559,
+            -6.9582262
+          ],
+          [
+            110.4469086,
+            -6.9582948
+          ],
+          [
+            110.448292,
+            -6.9598678
+          ],
+          [
+            110.4485213,
+            -6.9601034
+          ]
+        ]
+      },
+      "id": "way/573498132"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/573498134",
+        "electrified": "no",
+        "gauge": "1067",
+        "layer": "1",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "source": "HOT_InAWARESurvey_2018",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4456615,
+            -6.9570843
+          ],
+          [
+            110.4457214,
+            -6.957135
+          ]
+        ]
+      },
+      "id": "way/573498134"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/573498137",
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1067",
+        "layer": "1",
+        "maxspeed": "90",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "source": "HOT_InAWARESurvey_2018",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4458246,
+            -6.9571532
+          ],
+          [
+            110.4457481,
+            -6.9570874
+          ]
+        ]
+      },
+      "id": "way/573498137"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/573498140",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "90",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "source": "HOT_InAWARESurvey_2018",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4485392,
+            -6.9600795
+          ],
+          [
+            110.4483137,
+            -6.9598427
+          ],
+          [
+            110.4480295,
+            -6.9595217
+          ],
+          [
+            110.4476687,
+            -6.9591105
+          ],
+          [
+            110.4472962,
+            -6.958679
+          ],
+          [
+            110.4469569,
+            -6.9582759
+          ],
+          [
+            110.4469006,
+            -6.9582109
+          ],
+          [
+            110.4467417,
+            -6.9580297
+          ],
+          [
+            110.4465285,
+            -6.9578061
+          ],
+          [
+            110.4463255,
+            -6.957594
+          ],
+          [
+            110.446055,
+            -6.9573448
+          ],
+          [
+            110.4458246,
+            -6.9571532
+          ]
+        ]
+      },
+      "id": "way/573498140"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/573498142",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "90",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "source": "HOT_InAWARESurvey_2018",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4457018,
+            -6.9570506
+          ],
+          [
+            110.4451263,
+            -6.9565873
+          ],
+          [
+            110.4448293,
+            -6.9563497
+          ],
+          [
+            110.4446268,
+            -6.9561866
+          ],
+          [
+            110.444365,
+            -6.955989
+          ],
+          [
+            110.4441689,
+            -6.9558686
+          ],
+          [
+            110.44392,
+            -6.9557254
+          ],
+          [
+            110.4436194,
+            -6.9555863
+          ],
+          [
+            110.4432652,
+            -6.9554463
+          ],
+          [
+            110.4430669,
+            -6.9553865
+          ],
+          [
+            110.4428437,
+            -6.9553293
+          ],
+          [
+            110.4425031,
+            -6.9552574
+          ],
+          [
+            110.4422408,
+            -6.955227
+          ],
+          [
+            110.4418854,
+            -6.9552073
+          ],
+          [
+            110.4418281,
+            -6.9552085
+          ],
+          [
+            110.4416515,
+            -6.9552122
+          ],
+          [
+            110.44134,
+            -6.9552328
+          ],
+          [
+            110.4412823,
+            -6.9552413
+          ]
+        ]
+      },
+      "id": "way/573498142"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/573498145",
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1067",
+        "layer": "1",
+        "maxspeed": "90",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "source": "HOT_InAWARESurvey_2018",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4412823,
+            -6.9552413
+          ],
+          [
+            110.4406268,
+            -6.9553069
+          ]
+        ]
+      },
+      "id": "way/573498145"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/575884562",
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1067",
+        "layer": "1",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.3780998,
+            -6.9800725
+          ],
+          [
+            110.3779311,
+            -6.9800888
+          ]
+        ]
+      },
+      "id": "way/575884562"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/575884563",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.3779311,
+            -6.9800888
+          ],
+          [
+            110.3768363,
+            -6.9802113
+          ],
+          [
+            110.3762222,
+            -6.9802791
+          ]
+        ]
+      },
+      "id": "way/575884563"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/575884565",
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1067",
+        "layer": "1",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.3779197,
+            -6.9801446
+          ],
+          [
+            110.3781243,
+            -6.9801239
+          ]
+        ]
+      },
+      "id": "way/575884565"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/575884568",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.3762324,
+            -6.9803352
+          ],
+          [
+            110.3768385,
+            -6.9802649
+          ]
+        ]
+      },
+      "id": "way/575884568"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/578758431",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.3697639,
+            -6.981046
+          ],
+          [
+            110.3759654,
+            -6.9803622
+          ]
+        ]
+      },
+      "id": "way/578758431"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/578758434",
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1067",
+        "layer": "1",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.3697001,
+            -6.9810549
+          ],
+          [
+            110.3697639,
+            -6.981046
+          ]
+        ]
+      },
+      "id": "way/578758434"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/589805965",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "source": "HOT_InAWARESurvey_2018",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.3327602,
+            -6.9756912
+          ],
+          [
+            110.3340183,
+            -6.9754647
+          ],
+          [
+            110.3346647,
+            -6.9753449
+          ],
+          [
+            110.3355043,
+            -6.9751931
+          ],
+          [
+            110.3362914,
+            -6.9750378
+          ],
+          [
+            110.3366618,
+            -6.9749795
+          ],
+          [
+            110.3370052,
+            -6.974938
+          ],
+          [
+            110.3373193,
+            -6.9749052
+          ],
+          [
+            110.3384629,
+            -6.9748099
+          ],
+          [
+            110.3390429,
+            -6.9747809
+          ],
+          [
+            110.339596,
+            -6.9747618
+          ],
+          [
+            110.3402719,
+            -6.9747618
+          ],
+          [
+            110.3424768,
+            -6.9747886
+          ],
+          [
+            110.3433069,
+            -6.9748385
+          ],
+          [
+            110.3437962,
+            -6.9748939
+          ],
+          [
+            110.3443107,
+            -6.974988
+          ],
+          [
+            110.3447884,
+            -6.9750941
+          ],
+          [
+            110.3462275,
+            -6.9755075
+          ],
+          [
+            110.347679,
+            -6.9759389
+          ],
+          [
+            110.3491073,
+            -6.9763774
+          ],
+          [
+            110.3509126,
+            -6.9769388
+          ],
+          [
+            110.3522793,
+            -6.977328
+          ],
+          [
+            110.3548703,
+            -6.9781082
+          ],
+          [
+            110.3569838,
+            -6.9787341
+          ],
+          [
+            110.3576598,
+            -6.9789336
+          ],
+          [
+            110.3580501,
+            -6.9790543
+          ]
+        ]
+      },
+      "id": "way/589805965"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/754781845",
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1067",
+        "layer": "1",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "source": "HOT_InAWARESurvey_2018",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4495278,
+            -6.9610365
+          ],
+          [
+            110.4497444,
+            -6.9612268
+          ]
+        ]
+      },
+      "id": "way/754781845"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/807000364",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "railway:track_ref": "4",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.3638784,
+            -6.9807725
+          ],
+          [
+            110.3632636,
+            -6.9805359
+          ],
+          [
+            110.3629816,
+            -6.980445
+          ],
+          [
+            110.3598086,
+            -6.9794999
+          ],
+          [
+            110.3596198,
+            -6.979447
+          ],
+          [
+            110.3593055,
+            -6.9793843
+          ],
+          [
+            110.3590123,
+            -6.979312
+          ]
+        ]
+      },
+      "id": "way/807000364"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/807006328",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4406268,
+            -6.9553069
+          ],
+          [
+            110.4405788,
+            -6.9553135
+          ],
+          [
+            110.4401466,
+            -6.9553678
+          ],
+          [
+            110.4398994,
+            -6.9554133
+          ],
+          [
+            110.4396792,
+            -6.9554713
+          ],
+          [
+            110.4394291,
+            -6.9555456
+          ],
+          [
+            110.4391568,
+            -6.9556356
+          ]
+        ]
+      },
+      "id": "way/807006328"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/807006329",
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1067",
+        "layer": "1",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4391568,
+            -6.9556356
+          ],
+          [
+            110.4388364,
+            -6.9557477
+          ]
+        ]
+      },
+      "id": "way/807006329"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/807006330",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "source": "HOT_InAWARESurvey_2018",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4775181,
+            -6.9860859
+          ],
+          [
+            110.4783737,
+            -6.9868619
+          ],
+          [
+            110.4786502,
+            -6.9871124
+          ],
+          [
+            110.4795475,
+            -6.9879123
+          ],
+          [
+            110.4797946,
+            -6.9881325
+          ],
+          [
+            110.4819212,
+            -6.9900306
+          ],
+          [
+            110.4857091,
+            -6.993406
+          ],
+          [
+            110.4878553,
+            -6.9953213
+          ],
+          [
+            110.4909739,
+            -6.9981002
+          ],
+          [
+            110.4945983,
+            -7.0013308
+          ]
+        ]
+      },
+      "id": "way/807006330"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/807006332",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "railway:track_ref": "5",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4776319,
+            -6.9859372
+          ],
+          [
+            110.4773145,
+            -6.9856005
+          ],
+          [
+            110.4759295,
+            -6.9843534
+          ],
+          [
+            110.4753538,
+            -6.9838415
+          ],
+          [
+            110.4750953,
+            -6.9835909
+          ],
+          [
+            110.474612,
+            -6.9831666
+          ]
+        ]
+      },
+      "id": "way/807006332"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/807006334",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "railway:track_ref": "6",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.474612,
+            -6.9831666
+          ],
+          [
+            110.475124,
+            -6.9835555
+          ],
+          [
+            110.4759342,
+            -6.9843126
+          ],
+          [
+            110.4770634,
+            -6.9853213
+          ],
+          [
+            110.4774316,
+            -6.9856722
+          ],
+          [
+            110.4777817,
+            -6.9860963
+          ]
+        ]
+      },
+      "id": "way/807006334"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/807006335",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "railway:track_ref": "1",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4740132,
+            -6.9829725
+          ],
+          [
+            110.4743536,
+            -6.9833226
+          ],
+          [
+            110.4752063,
+            -6.9840907
+          ],
+          [
+            110.4770274,
+            -6.9857168
+          ],
+          [
+            110.4775181,
+            -6.9860859
+          ]
+        ]
+      },
+      "id": "way/807006335"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/807006370",
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1067",
+        "layer": "1",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "source": "HOT_InAWARESurvey_2018",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4498283,
+            -6.9612454
+          ],
+          [
+            110.4495306,
+            -6.9609765
+          ]
+        ]
+      },
+      "id": "way/807006370"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/826789642",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "yard"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4137013,
+            -6.9731746
+          ],
+          [
+            110.4139331,
+            -6.9729978
+          ],
+          [
+            110.414122,
+            -6.9728327
+          ],
+          [
+            110.4143477,
+            -6.9726507
+          ]
+        ]
+      },
+      "id": "way/826789642"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/826789643",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "crossover"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4112692,
+            -6.9752622
+          ],
+          [
+            110.4118532,
+            -6.9747733
+          ]
+        ]
+      },
+      "id": "way/826789643"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/826789644",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "crossover"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4118926,
+            -6.9747402
+          ],
+          [
+            110.4125373,
+            -6.974312
+          ]
+        ]
+      },
+      "id": "way/826789644"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/826789645",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "crossover"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.418529,
+            -6.9697675
+          ],
+          [
+            110.4180967,
+            -6.9701465
+          ]
+        ]
+      },
+      "id": "way/826789645"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/826789646",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "crossover"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4193107,
+            -6.9692366
+          ],
+          [
+            110.4186234,
+            -6.9696955
+          ]
+        ]
+      },
+      "id": "way/826789646"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/828590606",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "railway:track_ref": "8",
+        "service": "yard"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4261142,
+            -6.9653342
+          ],
+          [
+            110.426284,
+            -6.9651478
+          ],
+          [
+            110.4265788,
+            -6.9648015
+          ],
+          [
+            110.4266612,
+            -6.9647184
+          ],
+          [
+            110.4287305,
+            -6.9629879
+          ],
+          [
+            110.4289776,
+            -6.9627515
+          ],
+          [
+            110.4290933,
+            -6.9626195
+          ],
+          [
+            110.4292395,
+            -6.9623892
+          ],
+          [
+            110.4293138,
+            -6.9622576
+          ],
+          [
+            110.4293911,
+            -6.9620683
+          ],
+          [
+            110.4294442,
+            -6.9619293
+          ],
+          [
+            110.4294856,
+            -6.961788
+          ],
+          [
+            110.4295023,
+            -6.9617078
+          ]
+        ]
+      },
+      "id": "way/828590606"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/828590607",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "railway:track_ref": "7",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4294865,
+            -6.9619335
+          ],
+          [
+            110.4294364,
+            -6.9620845
+          ],
+          [
+            110.429336,
+            -6.9623005
+          ],
+          [
+            110.4292407,
+            -6.9624682
+          ],
+          [
+            110.4291636,
+            -6.96258
+          ],
+          [
+            110.4290784,
+            -6.962698
+          ],
+          [
+            110.4289262,
+            -6.9628612
+          ],
+          [
+            110.4286999,
+            -6.9630724
+          ],
+          [
+            110.4272337,
+            -6.9643
+          ],
+          [
+            110.4261142,
+            -6.9653342
+          ]
+        ]
+      },
+      "id": "way/828590607"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/828590608",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "spur",
+        "usage": "industrial"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4296039,
+            -6.9599848
+          ],
+          [
+            110.4296335,
+            -6.959562
+          ],
+          [
+            110.4296707,
+            -6.9594057
+          ],
+          [
+            110.4297278,
+            -6.9592546
+          ],
+          [
+            110.430519,
+            -6.957804
+          ]
+        ]
+      },
+      "id": "way/828590608"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/828590611",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "yard"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4268693,
+            -6.9649414
+          ],
+          [
+            110.4267474,
+            -6.9650403
+          ],
+          [
+            110.4264447,
+            -6.9652692
+          ],
+          [
+            110.4262942,
+            -6.9653777
+          ],
+          [
+            110.4259451,
+            -6.9656026
+          ]
+        ]
+      },
+      "id": "way/828590611"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/828590612",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "crossover"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4250138,
+            -6.9662243
+          ],
+          [
+            110.4243881,
+            -6.9665921
+          ]
+        ]
+      },
+      "id": "way/828590612"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/828590613",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "crossover"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4237093,
+            -6.9670957
+          ],
+          [
+            110.4242995,
+            -6.9666535
+          ]
+        ]
+      },
+      "id": "way/828590613"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/828708341",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.3768385,
+            -6.9802649
+          ],
+          [
+            110.3779197,
+            -6.9801446
+          ]
+        ]
+      },
+      "id": "way/828708341"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/834575036",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "spur",
+        "usage": "industrial"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4273861,
+            -6.946151
+          ],
+          [
+            110.4275074,
+            -6.9466724
+          ],
+          [
+            110.4276844,
+            -6.9473961
+          ],
+          [
+            110.4277659,
+            -6.9477294
+          ],
+          [
+            110.4279011,
+            -6.9482819
+          ],
+          [
+            110.4279215,
+            -6.9483792
+          ],
+          [
+            110.4279366,
+            -6.9484511
+          ],
+          [
+            110.4279507,
+            -6.9486164
+          ],
+          [
+            110.4279579,
+            -6.9487013
+          ],
+          [
+            110.4280373,
+            -6.9496973
+          ],
+          [
+            110.4280542,
+            -6.9498145
+          ],
+          [
+            110.4281147,
+            -6.9500352
+          ],
+          [
+            110.4281611,
+            -6.9501873
+          ],
+          [
+            110.4282125,
+            -6.9502844
+          ],
+          [
+            110.4283477,
+            -6.9504971
+          ],
+          [
+            110.4289038,
+            -6.9511653
+          ],
+          [
+            110.429019,
+            -6.9513399
+          ],
+          [
+            110.4290891,
+            -6.9514949
+          ],
+          [
+            110.4291684,
+            -6.9516815
+          ],
+          [
+            110.4291847,
+            -6.9517672
+          ],
+          [
+            110.4291955,
+            -6.9518829
+          ],
+          [
+            110.4291952,
+            -6.9520075
+          ],
+          [
+            110.4291977,
+            -6.9520437
+          ],
+          [
+            110.4291804,
+            -6.9521788
+          ],
+          [
+            110.4291458,
+            -6.9523439
+          ],
+          [
+            110.4290872,
+            -6.9525227
+          ],
+          [
+            110.4290007,
+            -6.9526853
+          ],
+          [
+            110.4285865,
+            -6.953336
+          ],
+          [
+            110.4285223,
+            -6.9534472
+          ],
+          [
+            110.4284655,
+            -6.9535811
+          ],
+          [
+            110.4284158,
+            -6.9537221
+          ],
+          [
+            110.4283838,
+            -6.953849
+          ],
+          [
+            110.428359,
+            -6.9539829
+          ],
+          [
+            110.4283448,
+            -6.9540957
+          ],
+          [
+            110.4283341,
+            -6.9542296
+          ],
+          [
+            110.4283376,
+            -6.9543882
+          ],
+          [
+            110.4283519,
+            -6.9545256
+          ],
+          [
+            110.428367,
+            -6.9545965
+          ],
+          [
+            110.4283767,
+            -6.9546419
+          ],
+          [
+            110.4284158,
+            -6.9547935
+          ],
+          [
+            110.428492,
+            -6.9550268
+          ]
+        ]
+      },
+      "id": "way/834575036"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1130582082",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "yard"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4278411,
+            -6.9639621
+          ],
+          [
+            110.4286158,
+            -6.9633133
+          ],
+          [
+            110.4288599,
+            -6.9631265
+          ],
+          [
+            110.4289963,
+            -6.9630157
+          ]
+        ]
+      },
+      "id": "way/1130582082"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1130582083",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "railway:track_ref": "3",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4264412,
+            -6.9651949
+          ],
+          [
+            110.4268825,
+            -6.9648724
+          ],
+          [
+            110.427177,
+            -6.9646276
+          ],
+          [
+            110.4287974,
+            -6.9632512
+          ],
+          [
+            110.4289402,
+            -6.9631125
+          ],
+          [
+            110.4291737,
+            -6.962835
+          ]
+        ]
+      },
+      "id": "way/1130582083"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1130582086",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4292635,
+            -6.962818
+          ],
+          [
+            110.4295121,
+            -6.9623802
+          ]
+        ]
+      },
+      "id": "way/1130582086"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1182155671",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "spur",
+        "usage": "industrial"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4296134,
+            -6.9586105
+          ],
+          [
+            110.4295651,
+            -6.957742
+          ],
+          [
+            110.4295103,
+            -6.9570075
+          ],
+          [
+            110.42945,
+            -6.9567866
+          ],
+          [
+            110.4293963,
+            -6.9565927
+          ],
+          [
+            110.4293561,
+            -6.956487
+          ],
+          [
+            110.4292267,
+            -6.9562035
+          ],
+          [
+            110.4291429,
+            -6.9560943
+          ],
+          [
+            110.4289594,
+            -6.9558504
+          ],
+          [
+            110.4289216,
+            -6.9558001
+          ],
+          [
+            110.4287566,
+            -6.9556018
+          ],
+          [
+            110.4286467,
+            -6.9553954
+          ],
+          [
+            110.4285079,
+            -6.9550702
+          ],
+          [
+            110.428492,
+            -6.9550268
+          ]
+        ]
+      },
+      "id": "way/1182155671"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1207070520",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "yard"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4140036,
+            -6.9734271
+          ],
+          [
+            110.4136106,
+            -6.9737132
+          ],
+          [
+            110.4135209,
+            -6.9737723
+          ],
+          [
+            110.413417,
+            -6.9738279
+          ],
+          [
+            110.4133372,
+            -6.9738694
+          ]
+        ]
+      },
+      "id": "way/1207070520"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1207070521",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "yard",
+        "tunnel": "covered"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4186587,
+            -6.9697953
+          ],
+          [
+            110.4186825,
+            -6.9697824
+          ],
+          [
+            110.4192554,
+            -6.9695251
+          ]
+        ]
+      },
+      "id": "way/1207070521"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1207070522",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "yard"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.418446,
+            -6.9700834
+          ],
+          [
+            110.4182044,
+            -6.97017
+          ],
+          [
+            110.4180982,
+            -6.9702169
+          ],
+          [
+            110.4179483,
+            -6.9703025
+          ]
+        ]
+      },
+      "id": "way/1207070522"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1207070524",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "yard"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4143477,
+            -6.9726507
+          ],
+          [
+            110.414014,
+            -6.9728812
+          ],
+          [
+            110.4138814,
+            -6.9729738
+          ],
+          [
+            110.4136649,
+            -6.9731244
+          ]
+        ]
+      },
+      "id": "way/1207070524"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1230032041",
+        "electrified": "no",
+        "gauge": "1067",
+        "layer": "1",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "source": "HOT_InAWARESurvey_2018",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4457481,
+            -6.9570874
+          ],
+          [
+            110.4457018,
+            -6.9570506
+          ]
+        ]
+      },
+      "id": "way/1230032041"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1230032042",
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1067",
+        "layer": "1",
+        "maxspeed": "90",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "source": "HOT_InAWARESurvey_2018",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4457214,
+            -6.957135
+          ],
+          [
+            110.4457893,
+            -6.9571897
+          ]
+        ]
+      },
+      "id": "way/1230032042"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1255509274",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "crossover"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.3690732,
+            -6.9810789
+          ],
+          [
+            110.3683359,
+            -6.9812016
+          ]
+        ]
+      },
+      "id": "way/1255509274"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1255509275",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "crossover"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.3576598,
+            -6.9789336
+          ],
+          [
+            110.3569935,
+            -6.978696
+          ]
+        ]
+      },
+      "id": "way/1255509275"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1255509278",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "railway:track_ref": "1",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.3580501,
+            -6.9790543
+          ],
+          [
+            110.3583895,
+            -6.9791866
+          ],
+          [
+            110.358621,
+            -6.9792697
+          ],
+          [
+            110.3587868,
+            -6.9793238
+          ],
+          [
+            110.3597367,
+            -6.9796083
+          ],
+          [
+            110.361621,
+            -6.9801715
+          ],
+          [
+            110.3629375,
+            -6.9805707
+          ],
+          [
+            110.363076,
+            -6.9806137
+          ],
+          [
+            110.3633134,
+            -6.9806782
+          ],
+          [
+            110.3635756,
+            -6.9807335
+          ],
+          [
+            110.3638694,
+            -6.9808063
+          ]
+        ]
+      },
+      "id": "way/1255509278"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1255825074",
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1067",
+        "layer": "1",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.394723,
+            -6.9782004
+          ],
+          [
+            110.3947982,
+            -6.9781921
+          ]
+        ]
+      },
+      "id": "way/1255825074"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1255825075",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.3889359,
+            -6.9788536
+          ],
+          [
+            110.3909292,
+            -6.9786316
+          ],
+          [
+            110.394723,
+            -6.9782004
+          ]
+        ]
+      },
+      "id": "way/1255825075"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1255825076",
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1067",
+        "layer": "1",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.3947954,
+            -6.9781275
+          ],
+          [
+            110.394704,
+            -6.9781385
+          ]
+        ]
+      },
+      "id": "way/1255825076"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1255825077",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.394704,
+            -6.9781385
+          ],
+          [
+            110.3909234,
+            -6.978569
+          ],
+          [
+            110.3889345,
+            -6.9787991
+          ]
+        ]
+      },
+      "id": "way/1255825077"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1255825078",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.3888245,
+            -6.978812
+          ],
+          [
+            110.3843259,
+            -6.9793732
+          ]
+        ]
+      },
+      "id": "way/1255825078"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1255825079",
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1067",
+        "layer": "1",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.3843259,
+            -6.9793732
+          ],
+          [
+            110.3842628,
+            -6.9793784
+          ]
+        ]
+      },
+      "id": "way/1255825079"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1255898531",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "yard"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.363076,
+            -6.9806137
+          ],
+          [
+            110.3640188,
+            -6.9809038
+          ]
+        ]
+      },
+      "id": "way/1255898531"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1255898532",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "source": "HOT_InAWARESurvey_2018",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.3759784,
+            -6.9803028
+          ],
+          [
+            110.3697688,
+            -6.9809984
+          ]
+        ]
+      },
+      "id": "way/1255898532"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1255898533",
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1067",
+        "layer": "1",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "source": "HOT_InAWARESurvey_2018",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.3697688,
+            -6.9809984
+          ],
+          [
+            110.3696983,
+            -6.9810074
+          ]
+        ]
+      },
+      "id": "way/1255898533"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1255898534",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "50",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4180967,
+            -6.9701465
+          ],
+          [
+            110.4193107,
+            -6.9692366
+          ],
+          [
+            110.4196445,
+            -6.9689926
+          ],
+          [
+            110.4198622,
+            -6.9688579
+          ],
+          [
+            110.4200604,
+            -6.9687617
+          ],
+          [
+            110.420152,
+            -6.9687215
+          ],
+          [
+            110.420267,
+            -6.968686
+          ],
+          [
+            110.4204624,
+            -6.968633
+          ],
+          [
+            110.4217797,
+            -6.9682749
+          ],
+          [
+            110.4219376,
+            -6.968227
+          ],
+          [
+            110.4221281,
+            -6.9681524
+          ],
+          [
+            110.4222351,
+            -6.9681079
+          ],
+          [
+            110.4224328,
+            -6.9679964
+          ],
+          [
+            110.4225983,
+            -6.9678766
+          ]
+        ]
+      },
+      "id": "way/1255898534"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1255898535",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "50",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4225265,
+            -6.9678667
+          ],
+          [
+            110.4224018,
+            -6.9679538
+          ],
+          [
+            110.4222224,
+            -6.9680619
+          ],
+          [
+            110.4220977,
+            -6.9681139
+          ],
+          [
+            110.4219154,
+            -6.9681889
+          ],
+          [
+            110.4217671,
+            -6.9682342
+          ],
+          [
+            110.4204502,
+            -6.968589
+          ],
+          [
+            110.4202569,
+            -6.9686408
+          ],
+          [
+            110.4201404,
+            -6.9686804
+          ],
+          [
+            110.4200301,
+            -6.9687252
+          ],
+          [
+            110.4198408,
+            -6.9688199
+          ],
+          [
+            110.4196247,
+            -6.9689532
+          ],
+          [
+            110.419382,
+            -6.9691227
+          ],
+          [
+            110.4188939,
+            -6.9694879
+          ],
+          [
+            110.4186234,
+            -6.9696955
+          ],
+          [
+            110.418529,
+            -6.9697675
+          ]
+        ]
+      },
+      "id": "way/1255898535"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1255898536",
+        "electrified": "no",
+        "gauge": "1067",
+        "name": "Segitiga Pembalik Semarang Poncol",
+        "railway": "rail",
+        "service": "wye"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4093796,
+            -6.9762935
+          ],
+          [
+            110.4097262,
+            -6.9761369
+          ],
+          [
+            110.4098787,
+            -6.9760589
+          ],
+          [
+            110.410016,
+            -6.9759855
+          ],
+          [
+            110.4102503,
+            -6.9758502
+          ],
+          [
+            110.4107327,
+            -6.9755302
+          ],
+          [
+            110.4108727,
+            -6.9754384
+          ],
+          [
+            110.4111189,
+            -6.9752651
+          ],
+          [
+            110.4111857,
+            -6.9752164
+          ],
+          [
+            110.4116406,
+            -6.974874
+          ],
+          [
+            110.412127,
+            -6.9745111
+          ],
+          [
+            110.412546,
+            -6.9742001
+          ],
+          [
+            110.4126008,
+            -6.9741596
+          ],
+          [
+            110.4131722,
+            -6.9737256
+          ],
+          [
+            110.4134748,
+            -6.97351
+          ]
+        ]
+      },
+      "id": "way/1255898536"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1255898537",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "50",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.422808,
+            -6.9677254
+          ],
+          [
+            110.4231231,
+            -6.9674946
+          ],
+          [
+            110.4237093,
+            -6.9670957
+          ],
+          [
+            110.4250138,
+            -6.9662243
+          ]
+        ]
+      },
+      "id": "way/1255898537"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1255898538",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "spur",
+        "usage": "industrial"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4305443,
+            -6.9578185
+          ],
+          [
+            110.4297845,
+            -6.9592079
+          ],
+          [
+            110.4297362,
+            -6.9593308
+          ],
+          [
+            110.4296916,
+            -6.9594733
+          ],
+          [
+            110.4296542,
+            -6.9596772
+          ],
+          [
+            110.4296443,
+            -6.9597971
+          ],
+          [
+            110.4296397,
+            -6.9612545
+          ]
+        ]
+      },
+      "id": "way/1255898538"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1255898539",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "spur"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4294865,
+            -6.9619335
+          ],
+          [
+            110.4295457,
+            -6.9616719
+          ],
+          [
+            110.4295841,
+            -6.9614378
+          ],
+          [
+            110.4295977,
+            -6.9612262
+          ],
+          [
+            110.4296041,
+            -6.9610571
+          ],
+          [
+            110.4296039,
+            -6.9599848
+          ],
+          [
+            110.4296134,
+            -6.9586105
+          ]
+        ]
+      },
+      "id": "way/1255898539"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1255898540",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "railway:track_ref": "1",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4272501,
+            -6.96472
+          ],
+          [
+            110.4289257,
+            -6.9633084
+          ],
+          [
+            110.428992,
+            -6.9632427
+          ],
+          [
+            110.4291543,
+            -6.9630579
+          ],
+          [
+            110.4293067,
+            -6.9628626
+          ],
+          [
+            110.4294433,
+            -6.9626532
+          ],
+          [
+            110.4295412,
+            -6.9624755
+          ],
+          [
+            110.4296407,
+            -6.9622757
+          ]
+        ]
+      },
+      "id": "way/1255898540"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1255898541",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "50",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4267477,
+            -6.9648387
+          ],
+          [
+            110.4258971,
+            -6.9655817
+          ],
+          [
+            110.4256162,
+            -6.9657738
+          ],
+          [
+            110.4252055,
+            -6.9660473
+          ],
+          [
+            110.4243881,
+            -6.9665921
+          ]
+        ]
+      },
+      "id": "way/1255898541"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1255898542",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "railway:track_ref": "4",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4278399,
+            -6.9640158
+          ],
+          [
+            110.4286738,
+            -6.9633147
+          ],
+          [
+            110.4289963,
+            -6.9630157
+          ]
+        ]
+      },
+      "id": "way/1255898542"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1255898543",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "crossover"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4335888,
+            -6.9575137
+          ],
+          [
+            110.4333813,
+            -6.957586
+          ],
+          [
+            110.4328812,
+            -6.9577729
+          ]
+        ]
+      },
+      "id": "way/1255898543"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1255898544",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "crossover"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4327074,
+            -6.9578192
+          ],
+          [
+            110.4319698,
+            -6.9579566
+          ]
+        ]
+      },
+      "id": "way/1255898544"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1255911827",
+        "electrified": "no",
+        "gauge": "1067",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "railway:track_ref": "5",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4296864,
+            -6.9606968
+          ],
+          [
+            110.4296806,
+            -6.96133
+          ],
+          [
+            110.4296584,
+            -6.9615769
+          ],
+          [
+            110.4296176,
+            -6.9618017
+          ],
+          [
+            110.4295487,
+            -6.9620239
+          ],
+          [
+            110.429487,
+            -6.962176
+          ],
+          [
+            110.4294224,
+            -6.9623276
+          ],
+          [
+            110.429373,
+            -6.9624202
+          ],
+          [
+            110.4293174,
+            -6.9625128
+          ],
+          [
+            110.4291895,
+            -6.9626969
+          ],
+          [
+            110.4290461,
+            -6.9628607
+          ],
+          [
+            110.4288843,
+            -6.9630211
+          ],
+          [
+            110.4286846,
+            -6.9631986
+          ],
+          [
+            110.4277828,
+            -6.9639587
+          ]
+        ]
+      },
+      "id": "way/1255911827"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1255911828",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "30",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4319698,
+            -6.9579566
+          ],
+          [
+            110.4319293,
+            -6.9579689
+          ],
+          [
+            110.4316017,
+            -6.9580681
+          ],
+          [
+            110.4314745,
+            -6.9581182
+          ],
+          [
+            110.431346,
+            -6.9581749
+          ],
+          [
+            110.4311517,
+            -6.958278
+          ],
+          [
+            110.4307364,
+            -6.9585401
+          ],
+          [
+            110.4305877,
+            -6.9586364
+          ],
+          [
+            110.4304267,
+            -6.9587754
+          ],
+          [
+            110.4302935,
+            -6.9588999
+          ],
+          [
+            110.430126,
+            -6.9591062
+          ],
+          [
+            110.4299824,
+            -6.9593182
+          ],
+          [
+            110.4299123,
+            -6.9594483
+          ],
+          [
+            110.4297877,
+            -6.9597526
+          ],
+          [
+            110.4297379,
+            -6.9599423
+          ],
+          [
+            110.4297053,
+            -6.9601344
+          ],
+          [
+            110.4296901,
+            -6.9603428
+          ],
+          [
+            110.4296864,
+            -6.9606968
+          ]
+        ]
+      },
+      "id": "way/1255911828"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1255911829",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "source": "HOT_InAWARESurvey_2018",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4485213,
+            -6.9601034
+          ],
+          [
+            110.4495278,
+            -6.9610365
+          ]
+        ]
+      },
+      "id": "way/1255911829"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1255911830",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "source": "HOT_InAWARESurvey_2018",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4495306,
+            -6.9609765
+          ],
+          [
+            110.4488832,
+            -6.9604011
+          ],
+          [
+            110.4485392,
+            -6.9600795
+          ]
+        ]
+      },
+      "id": "way/1255911830"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1255911831",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "railway:track_ref": "4",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4776319,
+            -6.9859372
+          ],
+          [
+            110.4773268,
+            -6.9856697
+          ],
+          [
+            110.4758961,
+            -6.9843756
+          ],
+          [
+            110.4753135,
+            -6.983859
+          ],
+          [
+            110.4744187,
+            -6.9829989
+          ]
+        ]
+      },
+      "id": "way/1255911831"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1255911832",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "crossover"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4722457,
+            -6.9813309
+          ],
+          [
+            110.4717626,
+            -6.9809571
+          ]
+        ]
+      },
+      "id": "way/1255911832"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1255911833",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "crossover"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4789749,
+            -6.9873382
+          ],
+          [
+            110.4795475,
+            -6.9879123
+          ]
+        ]
+      },
+      "id": "way/1255911833"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1255911834",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "source": "HOT_InAWARESurvey_2018",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4949192,
+            -7.0016134
+          ],
+          [
+            110.4952883,
+            -7.0019229
+          ],
+          [
+            110.4962748,
+            -7.0028185
+          ],
+          [
+            110.4980639,
+            -7.0044217
+          ],
+          [
+            110.5051329,
+            -7.0107244
+          ],
+          [
+            110.5071327,
+            -7.0125469
+          ]
+        ]
+      },
+      "id": "way/1255911834"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1255911835",
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1067",
+        "layer": "1",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "source": "HOT_InAWARESurvey_2018",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4945983,
+            -7.0013308
+          ],
+          [
+            110.4949192,
+            -7.0016134
+          ]
+        ]
+      },
+      "id": "way/1255911835"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1295964758",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "50",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "railway:track_ref": "5",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4277828,
+            -6.9639587
+          ],
+          [
+            110.4271599,
+            -6.9644859
+          ],
+          [
+            110.4267477,
+            -6.9648387
+          ]
+        ]
+      },
+      "id": "way/1295964758"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314333409",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "railway:track_ref": "2",
+        "source": "HOT_InAWARESurvey_2018",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.3580501,
+            -6.9790543
+          ],
+          [
+            110.3616301,
+            -6.9801244
+          ],
+          [
+            110.3629498,
+            -6.9805222
+          ],
+          [
+            110.3638694,
+            -6.9808063
+          ]
+        ]
+      },
+      "id": "way/1314333409"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314333410",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "source": "HOT_InAWARESurvey_2018",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.3696983,
+            -6.9810074
+          ],
+          [
+            110.3690732,
+            -6.9810789
+          ],
+          [
+            110.3672221,
+            -6.9812625
+          ],
+          [
+            110.366791,
+            -6.9812622
+          ],
+          [
+            110.3663175,
+            -6.9812498
+          ],
+          [
+            110.3657495,
+            -6.9812002
+          ],
+          [
+            110.3652929,
+            -6.9811288
+          ],
+          [
+            110.3647123,
+            -6.9810086
+          ],
+          [
+            110.3641787,
+            -6.9808599
+          ],
+          [
+            110.3638784,
+            -6.9807725
+          ]
+        ]
+      },
+      "id": "way/1314333410"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314333411",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "railway:track_ref": "3",
+        "source": "HOT_InAWARESurvey_2018",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.3638784,
+            -6.9807725
+          ],
+          [
+            110.3616407,
+            -6.9800902
+          ],
+          [
+            110.3590123,
+            -6.979312
+          ]
+        ]
+      },
+      "id": "way/1314333411"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314333412",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "source": "HOT_InAWARESurvey_2018",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.3638694,
+            -6.9808063
+          ],
+          [
+            110.3641702,
+            -6.9808961
+          ],
+          [
+            110.3647065,
+            -6.9810471
+          ],
+          [
+            110.3652537,
+            -6.9811659
+          ],
+          [
+            110.3657437,
+            -6.9812418
+          ],
+          [
+            110.3662283,
+            -6.9812905
+          ],
+          [
+            110.3667654,
+            -6.9813088
+          ],
+          [
+            110.3670685,
+            -6.9813098
+          ],
+          [
+            110.3676318,
+            -6.9812706
+          ],
+          [
+            110.3683359,
+            -6.9812016
+          ],
+          [
+            110.3697001,
+            -6.9810549
+          ]
+        ]
+      },
+      "id": "way/1314333412"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314333413",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.3843286,
+            -6.9794264
+          ],
+          [
+            110.3888369,
+            -6.9788647
+          ]
+        ]
+      },
+      "id": "way/1314333413"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314333414",
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1067",
+        "layer": "1",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.3842507,
+            -6.9794361
+          ],
+          [
+            110.3843286,
+            -6.9794264
+          ]
+        ]
+      },
+      "id": "way/1314333414"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314352829",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "railway:track_ref": "4",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4127009,
+            -6.9741886
+          ],
+          [
+            110.4140872,
+            -6.9731546
+          ],
+          [
+            110.4146365,
+            -6.9727491
+          ]
+        ]
+      },
+      "id": "way/1314352829"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314352830",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "railway:track_ref": "5",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4146028,
+            -6.9727096
+          ],
+          [
+            110.4129279,
+            -6.973974
+          ]
+        ]
+      },
+      "id": "way/1314352830"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314352831",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "yard"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4130127,
+            -6.9740079
+          ],
+          [
+            110.4129236,
+            -6.9740678
+          ],
+          [
+            110.412781,
+            -6.9741768
+          ]
+        ]
+      },
+      "id": "way/1314352831"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314352832",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4131299,
+            -6.97394
+          ],
+          [
+            110.4130127,
+            -6.9740079
+          ],
+          [
+            110.4127009,
+            -6.9741886
+          ]
+        ]
+      },
+      "id": "way/1314352832"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314352833",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4135445,
+            -6.9737088
+          ],
+          [
+            110.4131299,
+            -6.97394
+          ]
+        ]
+      },
+      "id": "way/1314352833"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314352834",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4129279,
+            -6.973974
+          ],
+          [
+            110.4134748,
+            -6.97351
+          ]
+        ]
+      },
+      "id": "way/1314352834"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314352835",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4139751,
+            -6.9730971
+          ],
+          [
+            110.4137727,
+            -6.9732838
+          ]
+        ]
+      },
+      "id": "way/1314352835"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314352836",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4141801,
+            -6.9729263
+          ],
+          [
+            110.4141482,
+            -6.9729517
+          ],
+          [
+            110.4139751,
+            -6.9730971
+          ]
+        ]
+      },
+      "id": "way/1314352836"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314352837",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "yard"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4139751,
+            -6.9730971
+          ],
+          [
+            110.4143491,
+            -6.9727251
+          ],
+          [
+            110.4144893,
+            -6.9725911
+          ],
+          [
+            110.4147098,
+            -6.9724185
+          ]
+        ]
+      },
+      "id": "way/1314352837"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314352839",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "railway:track_ref": "9",
+        "service": "yard"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4147098,
+            -6.9724185
+          ],
+          [
+            110.4151251,
+            -6.9721094
+          ],
+          [
+            110.4152504,
+            -6.9720098
+          ],
+          [
+            110.4153987,
+            -6.9718897
+          ]
+        ]
+      },
+      "id": "way/1314352839"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314352840",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "yard"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4143477,
+            -6.9726507
+          ],
+          [
+            110.4147098,
+            -6.9724185
+          ]
+        ]
+      },
+      "id": "way/1314352840"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314352841",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "yard",
+        "tunnel": "covered"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4136649,
+            -6.9731244
+          ],
+          [
+            110.4131688,
+            -6.9734694
+          ]
+        ]
+      },
+      "id": "way/1314352841"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314352842",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4134748,
+            -6.97351
+          ],
+          [
+            110.4137727,
+            -6.9732838
+          ]
+        ]
+      },
+      "id": "way/1314352842"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314352843",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4170863,
+            -6.970796
+          ],
+          [
+            110.416619,
+            -6.9711004
+          ]
+        ]
+      },
+      "id": "way/1314352843"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314352844",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4163035,
+            -6.9712967
+          ],
+          [
+            110.416619,
+            -6.9711004
+          ]
+        ]
+      },
+      "id": "way/1314352844"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314352845",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "50",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "railway:track_ref": "5",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4178086,
+            -6.9703031
+          ],
+          [
+            110.4165523,
+            -6.9712483
+          ],
+          [
+            110.4146028,
+            -6.9727096
+          ]
+        ]
+      },
+      "id": "way/1314352845"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314352846",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "50",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "railway:track_ref": "4",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4146365,
+            -6.9727491
+          ],
+          [
+            110.4151782,
+            -6.9723368
+          ],
+          [
+            110.4164587,
+            -6.9713825
+          ],
+          [
+            110.4175174,
+            -6.9705857
+          ]
+        ]
+      },
+      "id": "way/1314352846"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314352847",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4175174,
+            -6.9705857
+          ],
+          [
+            110.4170504,
+            -6.9709909
+          ]
+        ]
+      },
+      "id": "way/1314352847"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314352848",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4170504,
+            -6.9709909
+          ],
+          [
+            110.4170135,
+            -6.9710238
+          ]
+        ]
+      },
+      "id": "way/1314352848"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314352849",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4170863,
+            -6.970796
+          ],
+          [
+            110.4171784,
+            -6.9707253
+          ],
+          [
+            110.4178086,
+            -6.9703031
+          ]
+        ]
+      },
+      "id": "way/1314352849"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314352850",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4170135,
+            -6.9710238
+          ],
+          [
+            110.4168736,
+            -6.9711497
+          ],
+          [
+            110.4167532,
+            -6.9712692
+          ],
+          [
+            110.4166481,
+            -6.9713867
+          ],
+          [
+            110.4165067,
+            -6.9715173
+          ],
+          [
+            110.4163435,
+            -6.9716644
+          ]
+        ]
+      },
+      "id": "way/1314352850"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314352851",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "yard"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4172996,
+            -6.9707972
+          ],
+          [
+            110.4172501,
+            -6.9708524
+          ],
+          [
+            110.4171768,
+            -6.9709282
+          ],
+          [
+            110.4170568,
+            -6.9710413
+          ]
+        ]
+      },
+      "id": "way/1314352851"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314352852",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "yard",
+        "tunnel": "covered"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4185223,
+            -6.9700834
+          ],
+          [
+            110.4186255,
+            -6.9700115
+          ]
+        ]
+      },
+      "id": "way/1314352852"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314352853",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "yard",
+        "tunnel": "covered"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4185497,
+            -6.9701378
+          ],
+          [
+            110.4186089,
+            -6.9700976
+          ],
+          [
+            110.4193636,
+            -6.9697486
+          ]
+        ]
+      },
+      "id": "way/1314352853"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314352854",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "yard",
+        "tunnel": "covered"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4186255,
+            -6.9700115
+          ],
+          [
+            110.4185091,
+            -6.9700566
+          ]
+        ]
+      },
+      "id": "way/1314352854"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314352855",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "yard"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4184746,
+            -6.9699781
+          ],
+          [
+            110.4184018,
+            -6.9700149
+          ],
+          [
+            110.4182197,
+            -6.9701107
+          ]
+        ]
+      },
+      "id": "way/1314352855"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314352856",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "yard",
+        "tunnel": "covered"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4186782,
+            -6.9698362
+          ],
+          [
+            110.4192784,
+            -6.9695668
+          ]
+        ]
+      },
+      "id": "way/1314352856"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314352857",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "yard"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4183996,
+            -6.9699768
+          ],
+          [
+            110.4185981,
+            -6.9698342
+          ],
+          [
+            110.4186587,
+            -6.9697953
+          ]
+        ]
+      },
+      "id": "way/1314352857"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314352859",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "railway:track_ref": "3",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4160082,
+            -6.9717743
+          ],
+          [
+            110.4170135,
+            -6.9710238
+          ]
+        ]
+      },
+      "id": "way/1314352859"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314352860",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "railway:track_ref": "3",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4131299,
+            -6.97394
+          ],
+          [
+            110.4132638,
+            -6.973852
+          ],
+          [
+            110.4134212,
+            -6.9737388
+          ],
+          [
+            110.4139666,
+            -6.9733128
+          ]
+        ]
+      },
+      "id": "way/1314352860"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314382784",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4129279,
+            -6.973974
+          ],
+          [
+            110.4126178,
+            -6.9742005
+          ],
+          [
+            110.4125666,
+            -6.9742415
+          ],
+          [
+            110.4118926,
+            -6.9747402
+          ]
+        ]
+      },
+      "id": "way/1314382784"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314382785",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4125373,
+            -6.974312
+          ],
+          [
+            110.4125917,
+            -6.9742729
+          ],
+          [
+            110.4126404,
+            -6.974236
+          ],
+          [
+            110.4127009,
+            -6.9741886
+          ]
+        ]
+      },
+      "id": "way/1314382785"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314382786",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "50",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4175174,
+            -6.9705857
+          ],
+          [
+            110.4180967,
+            -6.9701465
+          ]
+        ]
+      },
+      "id": "way/1314382786"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314382787",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "50",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.418529,
+            -6.9697675
+          ],
+          [
+            110.4178086,
+            -6.9703031
+          ]
+        ]
+      },
+      "id": "way/1314382787"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314382788",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "railway:track_ref": "1",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4163435,
+            -6.9716644
+          ],
+          [
+            110.4160205,
+            -6.9719093
+          ]
+        ]
+      },
+      "id": "way/1314382788"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314382789",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "railway:track_ref": "1",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4141818,
+            -6.973293
+          ],
+          [
+            110.4140036,
+            -6.9734271
+          ],
+          [
+            110.4137461,
+            -6.9735881
+          ],
+          [
+            110.4135445,
+            -6.9737088
+          ]
+        ]
+      },
+      "id": "way/1314382789"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314382790",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "50",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4256398,
+            -6.9658029
+          ],
+          [
+            110.4259451,
+            -6.9656026
+          ]
+        ]
+      },
+      "id": "way/1314382790"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314382791",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4261142,
+            -6.9653342
+          ],
+          [
+            110.4260796,
+            -6.9653667
+          ],
+          [
+            110.4259537,
+            -6.9654865
+          ],
+          [
+            110.4257915,
+            -6.9656354
+          ],
+          [
+            110.4256162,
+            -6.9657738
+          ]
+        ]
+      },
+      "id": "way/1314382791"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314382792",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4296248,
+            -6.9613947
+          ],
+          [
+            110.4295875,
+            -6.9615992
+          ],
+          [
+            110.4295472,
+            -6.9617506
+          ],
+          [
+            110.4294865,
+            -6.9619335
+          ]
+        ]
+      },
+      "id": "way/1314382792"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314382793",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "railway:track_ref": "VI",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4296864,
+            -6.9606968
+          ],
+          [
+            110.4296397,
+            -6.9612545
+          ],
+          [
+            110.4296248,
+            -6.9613947
+          ]
+        ]
+      },
+      "id": "way/1314382793"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314382794",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "railway:track_ref": "IV",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4289963,
+            -6.9630157
+          ],
+          [
+            110.4291737,
+            -6.962835
+          ]
+        ]
+      },
+      "id": "way/1314382794"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314382795",
+        "electrified": "no",
+        "gauge": "1067",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4259451,
+            -6.9656026
+          ],
+          [
+            110.4261184,
+            -6.9654703
+          ],
+          [
+            110.4261992,
+            -6.9654055
+          ],
+          [
+            110.4264412,
+            -6.9651949
+          ]
+        ]
+      },
+      "id": "way/1314382795"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314382796",
+        "electrified": "no",
+        "gauge": "1067",
+        "passenger_lines": "2",
+        "railway": "rail",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4256398,
+            -6.9658029
+          ],
+          [
+            110.4259779,
+            -6.965622
+          ]
+        ]
+      },
+      "id": "way/1314382796"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314382797",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "yard"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4292635,
+            -6.962818
+          ],
+          [
+            110.4295075,
+            -6.9624585
+          ],
+          [
+            110.4295791,
+            -6.9623246
+          ]
+        ]
+      },
+      "id": "way/1314382797"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314382800",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4291737,
+            -6.962835
+          ],
+          [
+            110.4292533,
+            -6.9627451
+          ],
+          [
+            110.4293512,
+            -6.9626148
+          ],
+          [
+            110.4295121,
+            -6.9623802
+          ],
+          [
+            110.4296397,
+            -6.9621265
+          ],
+          [
+            110.4297276,
+            -6.9618959
+          ],
+          [
+            110.4297759,
+            -6.9616921
+          ],
+          [
+            110.42981,
+            -6.9614654
+          ],
+          [
+            110.4298179,
+            -6.9612721
+          ],
+          [
+            110.4298174,
+            -6.9611357
+          ],
+          [
+            110.429811,
+            -6.9609919
+          ]
+        ]
+      },
+      "id": "way/1314382800"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314386462",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "railway:track_ref": "1",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4296407,
+            -6.9622757
+          ],
+          [
+            110.4297494,
+            -6.9619908
+          ],
+          [
+            110.4298172,
+            -6.9617413
+          ],
+          [
+            110.4298443,
+            -6.961527
+          ],
+          [
+            110.429847,
+            -6.9613355
+          ],
+          [
+            110.4298338,
+            -6.9611639
+          ],
+          [
+            110.429811,
+            -6.9609919
+          ]
+        ]
+      },
+      "id": "way/1314386462"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314386463",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "railway:track_ref": "1",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4259779,
+            -6.965622
+          ],
+          [
+            110.4263174,
+            -6.9654494
+          ],
+          [
+            110.4265265,
+            -6.9653144
+          ],
+          [
+            110.4266786,
+            -6.9652053
+          ],
+          [
+            110.4269186,
+            -6.9650082
+          ],
+          [
+            110.4272501,
+            -6.96472
+          ]
+        ]
+      },
+      "id": "way/1314386463"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314386464",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "50",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4243881,
+            -6.9665921
+          ],
+          [
+            110.4242995,
+            -6.9666535
+          ],
+          [
+            110.423088,
+            -6.9674732
+          ],
+          [
+            110.4227585,
+            -6.9677004
+          ]
+        ]
+      },
+      "id": "way/1314386464"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314386465",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "50",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4250138,
+            -6.9662243
+          ],
+          [
+            110.4252014,
+            -6.9660953
+          ],
+          [
+            110.4256398,
+            -6.9658029
+          ]
+        ]
+      },
+      "id": "way/1314386465"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314561778",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.429811,
+            -6.9609919
+          ],
+          [
+            110.4297726,
+            -6.9605088
+          ],
+          [
+            110.4297675,
+            -6.960262
+          ],
+          [
+            110.4297737,
+            -6.9601098
+          ],
+          [
+            110.4297977,
+            -6.9599546
+          ],
+          [
+            110.4298332,
+            -6.9597732
+          ],
+          [
+            110.4298835,
+            -6.9596162
+          ],
+          [
+            110.4299482,
+            -6.9594656
+          ],
+          [
+            110.4300111,
+            -6.9593482
+          ],
+          [
+            110.4301731,
+            -6.9591253
+          ],
+          [
+            110.4303393,
+            -6.9589395
+          ],
+          [
+            110.4304472,
+            -6.9588359
+          ],
+          [
+            110.4305971,
+            -6.9587065
+          ],
+          [
+            110.4307381,
+            -6.9586008
+          ],
+          [
+            110.4311567,
+            -6.9583446
+          ],
+          [
+            110.4314023,
+            -6.9582233
+          ],
+          [
+            110.4317095,
+            -6.9581024
+          ],
+          [
+            110.4319859,
+            -6.9580173
+          ],
+          [
+            110.4327074,
+            -6.9578192
+          ],
+          [
+            110.4328812,
+            -6.9577729
+          ]
+        ]
+      },
+      "id": "way/1314561778"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314561779",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4335888,
+            -6.9575137
+          ],
+          [
+            110.4319698,
+            -6.9579566
+          ]
+        ]
+      },
+      "id": "way/1314561779"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314561780",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.494649,
+            -7.0012828
+          ],
+          [
+            110.4909865,
+            -6.9980455
+          ],
+          [
+            110.4857393,
+            -6.9933686
+          ],
+          [
+            110.4798228,
+            -6.9880937
+          ],
+          [
+            110.4789749,
+            -6.9873382
+          ],
+          [
+            110.478538,
+            -6.9869489
+          ]
+        ]
+      },
+      "id": "way/1314561780"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314561781",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "source": "HOT_InAWARESurvey_2018",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4497444,
+            -6.9612268
+          ],
+          [
+            110.4500548,
+            -6.9615096
+          ],
+          [
+            110.4510396,
+            -6.9623783
+          ],
+          [
+            110.453541,
+            -6.9647009
+          ],
+          [
+            110.4557846,
+            -6.9666965
+          ],
+          [
+            110.4567974,
+            -6.9676058
+          ],
+          [
+            110.4580054,
+            -6.9686824
+          ],
+          [
+            110.4605533,
+            -6.970952
+          ],
+          [
+            110.4624341,
+            -6.972636
+          ],
+          [
+            110.464092,
+            -6.9741166
+          ],
+          [
+            110.4644985,
+            -6.9744696
+          ],
+          [
+            110.4691445,
+            -6.9786383
+          ],
+          [
+            110.4717626,
+            -6.9809571
+          ],
+          [
+            110.4722144,
+            -6.9813711
+          ],
+          [
+            110.473938,
+            -6.9829029
+          ],
+          [
+            110.4740132,
+            -6.9829725
+          ]
+        ]
+      },
+      "id": "way/1314561781"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314561782",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.474612,
+            -6.9831666
+          ],
+          [
+            110.4744187,
+            -6.9829989
+          ],
+          [
+            110.4742605,
+            -6.9828612
+          ],
+          [
+            110.4741328,
+            -6.9827609
+          ],
+          [
+            110.4740853,
+            -6.9827288
+          ],
+          [
+            110.4739469,
+            -6.9826351
+          ],
+          [
+            110.4734569,
+            -6.9823465
+          ],
+          [
+            110.4732148,
+            -6.9821696
+          ],
+          [
+            110.472943,
+            -6.981952
+          ]
+        ]
+      },
+      "id": "way/1314561782"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314561783",
+        "electrified": "no",
+        "gauge": "1067",
+        "railway": "rail",
+        "service": "siding"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.478538,
+            -6.9869489
+          ],
+          [
+            110.4782897,
+            -6.9866973
+          ],
+          [
+            110.4780145,
+            -6.9863491
+          ],
+          [
+            110.4777817,
+            -6.9860963
+          ],
+          [
+            110.4776319,
+            -6.9859372
+          ]
+        ]
+      },
+      "id": "way/1314561783"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314561784",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "railway:track_ref": "2",
+        "source": "HOT_InAWARESurvey_2018",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.4740132,
+            -6.9829725
+          ],
+          [
+            110.4742305,
+            -6.9831688
+          ],
+          [
+            110.4747417,
+            -6.9836098
+          ],
+          [
+            110.4750483,
+            -6.983884
+          ],
+          [
+            110.4764218,
+            -6.9851148
+          ],
+          [
+            110.4770988,
+            -6.9857215
+          ],
+          [
+            110.4775181,
+            -6.9860859
+          ]
+        ]
+      },
+      "id": "way/1314561784"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1314561785",
+        "electrified": "no",
+        "gauge": "1067",
+        "maxspeed": "120",
+        "name": "Jalur Kereta Api Tegal–Semarang–Brumbung",
+        "railway": "rail",
+        "railway:track_ref": "3",
+        "usage": "main",
+        "wikidata": "Q12487148",
+        "wikipedia": "id:Jalur kereta api Tegal–Brumbung"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.478538,
+            -6.9869489
+          ],
+          [
+            110.4775152,
+            -6.9860328
+          ],
+          [
+            110.4771336,
+            -6.9856893
+          ],
+          [
+            110.4764405,
+            -6.9850736
+          ],
+          [
+            110.4756252,
+            -6.9843408
+          ],
+          [
+            110.4754096,
+            -6.984147
+          ],
+          [
+            110.4739633,
+            -6.9828742
+          ],
+          [
+            110.472943,
+            -6.981952
+          ]
+        ]
+      },
+      "id": "way/1314561785"
+    }
+  ]
+}

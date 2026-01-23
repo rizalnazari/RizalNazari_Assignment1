@@ -1,0 +1,2714 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-01-22T13:40:56Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/340405768",
+        "access:roof": "no",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Letjen Suprapto no.3",
+        "amenity": "arts_centre",
+        "backup_generator": "yes",
+        "building": "yes",
+        "building:condition": "good",
+        "building:floor": "ceramics",
+        "building:levels": "1",
+        "building:material": "brick",
+        "building:roof": "tin",
+        "historic": "building",
+        "name": "Miwiti Space",
+        "roof:angle": "30",
+        "roof:shape": "hipped",
+        "shop": "vacant"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4259012,
+              -6.9686958
+            ],
+            [
+              110.42593,
+              -6.9688453
+            ],
+            [
+              110.4261157,
+              -6.9688077
+            ],
+            [
+              110.4260885,
+              -6.9686613
+            ],
+            [
+              110.4259012,
+              -6.9686958
+            ]
+          ]
+        ]
+      },
+      "id": "way/340405768"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/340412397",
+        "building": "commercial",
+        "building:levels": "2",
+        "historic": "building",
+        "name": "Gedung MARBA",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4277641,
+              -6.9684839
+            ],
+            [
+              110.4277689,
+              -6.968646
+            ],
+            [
+              110.4280319,
+              -6.9686336
+            ],
+            [
+              110.4280268,
+              -6.9685105
+            ],
+            [
+              110.4279842,
+              -6.968474
+            ],
+            [
+              110.4277641,
+              -6.9684839
+            ]
+          ]
+        ]
+      },
+      "id": "way/340412397"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/340412421",
+        "building": "commercial",
+        "building:levels": "2",
+        "historic": "building",
+        "roof:angle": "30",
+        "roof:shape": "hipped",
+        "shop": "vacant"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4276,
+              -6.9689315
+            ],
+            [
+              110.4276118,
+              -6.9691623
+            ],
+            [
+              110.4277792,
+              -6.9691576
+            ],
+            [
+              110.4277792,
+              -6.969103
+            ],
+            [
+              110.4276882,
+              -6.9691054
+            ],
+            [
+              110.4276869,
+              -6.9690632
+            ],
+            [
+              110.4277048,
+              -6.9690624
+            ],
+            [
+              110.4277,
+              -6.9689674
+            ],
+            [
+              110.4277327,
+              -6.9689658
+            ],
+            [
+              110.4277306,
+              -6.9689243
+            ],
+            [
+              110.42768,
+              -6.9689271
+            ],
+            [
+              110.4276,
+              -6.9689315
+            ]
+          ]
+        ]
+      },
+      "id": "way/340412421"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/340412422",
+        "building": "yes",
+        "building:levels": "2",
+        "historic": "building",
+        "name": "Wees-en Boedelkamer te Semarang",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4285282,
+              -6.9683799
+            ],
+            [
+              110.4285629,
+              -6.9685396
+            ],
+            [
+              110.4286986,
+              -6.9685106
+            ],
+            [
+              110.4286639,
+              -6.9683509
+            ],
+            [
+              110.4285282,
+              -6.9683799
+            ]
+          ]
+        ]
+      },
+      "id": "way/340412422"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/340412431",
+        "addr:city": "Semarang",
+        "addr:country": "ID",
+        "addr:housenumber": "37",
+        "addr:street": "Jalan Letjen Suprapto",
+        "building": "commercial",
+        "building:levels": "2",
+        "historic": "building",
+        "name": "NV Semarangsche Automobiel Maatschappij",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.428356,
+              -6.9684188
+            ],
+            [
+              110.4283869,
+              -6.9685614
+            ],
+            [
+              110.4283897,
+              -6.9685743
+            ],
+            [
+              110.4284169,
+              -6.9685685
+            ],
+            [
+              110.4284745,
+              -6.9685562
+            ],
+            [
+              110.4284408,
+              -6.9684007
+            ],
+            [
+              110.428356,
+              -6.9684188
+            ]
+          ]
+        ]
+      },
+      "id": "way/340412431"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/340412445",
+        "building": "commercial",
+        "building:levels": "2",
+        "historic": "building",
+        "name": "NV Semarangsche Automobiel Maatschappij",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4285282,
+              -6.9683799
+            ],
+            [
+              110.4284408,
+              -6.9684007
+            ],
+            [
+              110.4284745,
+              -6.9685562
+            ],
+            [
+              110.4285629,
+              -6.9685396
+            ],
+            [
+              110.4285282,
+              -6.9683799
+            ]
+          ]
+        ]
+      },
+      "id": "way/340412445"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/340412447",
+        "building": "commercial",
+        "building:levels": "2",
+        "historic": "building",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4277792,
+              -6.9691576
+            ],
+            [
+              110.4277817,
+              -6.9692702
+            ],
+            [
+              110.4279352,
+              -6.9692687
+            ],
+            [
+              110.4279353,
+              -6.9691564
+            ],
+            [
+              110.4278717,
+              -6.9691563
+            ],
+            [
+              110.4277792,
+              -6.9691576
+            ]
+          ]
+        ]
+      },
+      "id": "way/340412447"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/340418245",
+        "amenity": "restaurant",
+        "building": "commercial",
+        "building:levels": "2",
+        "historic": "building",
+        "name": "Sai Ramen",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4298449,
+              -6.9678816
+            ],
+            [
+              110.4298955,
+              -6.9679866
+            ],
+            [
+              110.4299526,
+              -6.9679595
+            ],
+            [
+              110.4299436,
+              -6.967941
+            ],
+            [
+              110.4300597,
+              -6.9678859
+            ],
+            [
+              110.430018,
+              -6.9677994
+            ],
+            [
+              110.4298449,
+              -6.9678816
+            ]
+          ]
+        ]
+      },
+      "id": "way/340418245"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/340788337",
+        "historic": "ruins",
+        "historic:civilization": "modern"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.429451,
+              -6.9656057
+            ],
+            [
+              110.4298237,
+              -6.9666332
+            ],
+            [
+              110.4301535,
+              -6.9665513
+            ],
+            [
+              110.4298625,
+              -6.9654636
+            ],
+            [
+              110.429451,
+              -6.9656057
+            ]
+          ]
+        ]
+      },
+      "id": "way/340788337"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/342882301",
+        "building": "commercial",
+        "building:levels": "2",
+        "historic": "building",
+        "name": "Gedung Perkebunan Nusantara 15",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4256164,
+              -6.9690959
+            ],
+            [
+              110.4255497,
+              -6.9691288
+            ],
+            [
+              110.4257419,
+              -6.9694727
+            ],
+            [
+              110.425855,
+              -6.9694486
+            ],
+            [
+              110.4258005,
+              -6.9693385
+            ],
+            [
+              110.4257422,
+              -6.9692195
+            ],
+            [
+              110.4256372,
+              -6.9692683
+            ],
+            [
+              110.4255899,
+              -6.9691864
+            ],
+            [
+              110.4256474,
+              -6.969158
+            ],
+            [
+              110.4256164,
+              -6.9690959
+            ]
+          ]
+        ]
+      },
+      "id": "way/342882301"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/342882310",
+        "abandoned:building": "retail",
+        "building": "yes",
+        "building:levels": "2",
+        "damaged:building": "yes",
+        "historic": "building",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4263931,
+              -6.9690082
+            ],
+            [
+              110.4264132,
+              -6.9692108
+            ],
+            [
+              110.4263359,
+              -6.9692279
+            ],
+            [
+              110.4263575,
+              -6.9693472
+            ],
+            [
+              110.4265142,
+              -6.9693158
+            ],
+            [
+              110.4265573,
+              -6.9692555
+            ],
+            [
+              110.4265393,
+              -6.968994
+            ],
+            [
+              110.4263931,
+              -6.9690082
+            ]
+          ]
+        ]
+      },
+      "id": "way/342882310"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/342882319",
+        "addr:city": "Semarang",
+        "addr:street": "Jalan Letjen. Suprapto",
+        "building": "commercial",
+        "building:levels": "2",
+        "historic": "building",
+        "name": "Pharpos",
+        "office": "company",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4257253,
+              -6.9687269
+            ],
+            [
+              110.4254649,
+              -6.968769
+            ],
+            [
+              110.4253754,
+              -6.9688199
+            ],
+            [
+              110.4254481,
+              -6.9689458
+            ],
+            [
+              110.4255651,
+              -6.9688793
+            ],
+            [
+              110.4257504,
+              -6.9688456
+            ],
+            [
+              110.4257253,
+              -6.9687269
+            ]
+          ]
+        ]
+      },
+      "id": "way/342882319"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/342882320",
+        "access:roof": "no",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Kepodang 32 - 34",
+        "amenity": "bank",
+        "backup_generator": "yes",
+        "brand": "Bank Mandiri",
+        "brand:wikidata": "Q806639",
+        "building": "bank",
+        "building:condition": "good",
+        "building:floor": "ceramics",
+        "building:levels": "2",
+        "building:material": "brick",
+        "building:roof": "tile",
+        "building:structure": "confined_masonry",
+        "capacity:persons": "250-500",
+        "historic": "building",
+        "name": "Bank Mandiri",
+        "roof:angle": "30",
+        "roof:shape": "hipped",
+        "source": "HOT_InAWARESurvey_2018"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4273971,
+              -6.9688984
+            ],
+            [
+              110.4274017,
+              -6.9690979
+            ],
+            [
+              110.4273733,
+              -6.9690985
+            ],
+            [
+              110.4273767,
+              -6.9692435
+            ],
+            [
+              110.4275239,
+              -6.9692433
+            ],
+            [
+              110.4275461,
+              -6.9692129
+            ],
+            [
+              110.4275228,
+              -6.9688949
+            ],
+            [
+              110.4273971,
+              -6.9688984
+            ]
+          ]
+        ]
+      },
+      "id": "way/342882320"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/342907139",
+        "addr:city": "Semarang",
+        "addr:street": "Jalan Letjen. Suprapto",
+        "building": "commercial",
+        "building:levels": "3",
+        "historic": "building",
+        "name": "Ex Jiwasraya",
+        "roof:angle": "30",
+        "roof:shape": "hipped",
+        "shop": "vacant"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.427248,
+              -6.9685231
+            ],
+            [
+              110.4272594,
+              -6.9687756
+            ],
+            [
+              110.4273519,
+              -6.9687718
+            ],
+            [
+              110.4275165,
+              -6.9687634
+            ],
+            [
+              110.4275058,
+              -6.9686072
+            ],
+            [
+              110.4273558,
+              -6.9686169
+            ],
+            [
+              110.4273492,
+              -6.9685164
+            ],
+            [
+              110.427248,
+              -6.9685231
+            ]
+          ]
+        ]
+      },
+      "id": "way/342907139"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/343507664",
+        "building": "military",
+        "building:levels": "2",
+        "historic": "building",
+        "name": "Koperasi Puskopad Dam I V Dip.",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4259407,
+              -6.9695244
+            ],
+            [
+              110.4259939,
+              -6.9698281
+            ],
+            [
+              110.4262241,
+              -6.9697883
+            ],
+            [
+              110.4262196,
+              -6.9697625
+            ],
+            [
+              110.4261987,
+              -6.9696432
+            ],
+            [
+              110.4261709,
+              -6.9694847
+            ],
+            [
+              110.4259407,
+              -6.9695244
+            ]
+          ]
+        ]
+      },
+      "id": "way/343507664"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/343507705",
+        "addr:city": "Semarang",
+        "addr:street": "Jalan Letnan Jenderal Suprapto",
+        "amenity": "community_centre",
+        "building": "yes",
+        "building:levels": "1",
+        "historic": "building",
+        "name": "Semarang Creative Gallery",
+        "operator": "Dinas Pariwisata Kota Semarang",
+        "operator:type": "government_facility-public",
+        "phone": "0895393356855",
+        "roof:angle": "30",
+        "roof:shape": "hipped",
+        "tactile_paving": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q115781583"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4262085,
+              -6.9686678
+            ],
+            [
+              110.4262312,
+              -6.9688411
+            ],
+            [
+              110.4263724,
+              -6.9688207
+            ],
+            [
+              110.4264691,
+              -6.9688093
+            ],
+            [
+              110.4264485,
+              -6.9686364
+            ],
+            [
+              110.4262085,
+              -6.9686678
+            ]
+          ]
+        ]
+      },
+      "id": "way/343507705"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/359399949",
+        "building": "commercial",
+        "building:levels": "2",
+        "historic": "building",
+        "name": "PT Jutarasa Abadi",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4267836,
+              -6.9685245
+            ],
+            [
+              110.4267839,
+              -6.9685284
+            ],
+            [
+              110.4267943,
+              -6.96866
+            ],
+            [
+              110.4268699,
+              -6.9686541
+            ],
+            [
+              110.4268694,
+              -6.968645
+            ],
+            [
+              110.4268606,
+              -6.9685334
+            ],
+            [
+              110.4268594,
+              -6.9685185
+            ],
+            [
+              110.4267836,
+              -6.9685245
+            ]
+          ]
+        ]
+      },
+      "id": "way/359399949"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/359399954",
+        "amenity": "cafe",
+        "building": "commercial",
+        "building:levels": "2",
+        "historic": "building",
+        "name": "Hero Cofee Shop",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.427248,
+              -6.9693498
+            ],
+            [
+              110.4272502,
+              -6.9695224
+            ],
+            [
+              110.4273697,
+              -6.9695207
+            ],
+            [
+              110.4273689,
+              -6.9694917
+            ],
+            [
+              110.4273678,
+              -6.9694441
+            ],
+            [
+              110.4273669,
+              -6.9693953
+            ],
+            [
+              110.4273661,
+              -6.9693477
+            ],
+            [
+              110.427248,
+              -6.9693498
+            ]
+          ]
+        ]
+      },
+      "id": "way/359399954"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/518765641",
+        "building": "yes",
+        "historic": "ruins",
+        "historic:civilization": "modern"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4243524,
+              -6.9677634
+            ],
+            [
+              110.4243344,
+              -6.9678264
+            ],
+            [
+              110.4243968,
+              -6.9678439
+            ],
+            [
+              110.4243869,
+              -6.9678784
+            ],
+            [
+              110.4244377,
+              -6.9678927
+            ],
+            [
+              110.4244485,
+              -6.9678547
+            ],
+            [
+              110.4245002,
+              -6.9678692
+            ],
+            [
+              110.4245179,
+              -6.9678072
+            ],
+            [
+              110.4244699,
+              -6.9677937
+            ],
+            [
+              110.424486,
+              -6.9677373
+            ],
+            [
+              110.424414,
+              -6.967717
+            ],
+            [
+              110.4243972,
+              -6.967776
+            ],
+            [
+              110.4243524,
+              -6.9677634
+            ]
+          ]
+        ]
+      },
+      "id": "way/518765641"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/568039588",
+        "amenity": "restaurant",
+        "building": "commercial",
+        "building:levels": "1",
+        "historic": "building",
+        "name": "KOOPMAN Resto - Kota Lama",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4257253,
+              -6.9687269
+            ],
+            [
+              110.4257504,
+              -6.9688456
+            ],
+            [
+              110.4257703,
+              -6.9689396
+            ],
+            [
+              110.4257891,
+              -6.9690284
+            ],
+            [
+              110.42596,
+              -6.9689909
+            ],
+            [
+              110.42593,
+              -6.9688453
+            ],
+            [
+              110.4259012,
+              -6.9686958
+            ],
+            [
+              110.4257253,
+              -6.9687269
+            ]
+          ]
+        ]
+      },
+      "id": "way/568039588"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/568039590",
+        "abandoned:building": "retail",
+        "building": "commercial",
+        "building:levels": "2",
+        "historic": "building",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4254481,
+              -6.9689458
+            ],
+            [
+              110.4255497,
+              -6.9691288
+            ],
+            [
+              110.4256164,
+              -6.9690959
+            ],
+            [
+              110.4256647,
+              -6.9690694
+            ],
+            [
+              110.4256201,
+              -6.9689843
+            ],
+            [
+              110.4255651,
+              -6.9688793
+            ],
+            [
+              110.4254481,
+              -6.9689458
+            ]
+          ]
+        ]
+      },
+      "id": "way/568039590"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/568079452",
+        "building": "ruin",
+        "building:levels": "1",
+        "historic": "ruins",
+        "name": "Rumah Akar"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4269603,
+              -6.9691205
+            ],
+            [
+              110.4269675,
+              -6.9692768
+            ],
+            [
+              110.4270945,
+              -6.9692729
+            ],
+            [
+              110.4270937,
+              -6.9692473
+            ],
+            [
+              110.4270896,
+              -6.9691164
+            ],
+            [
+              110.4269603,
+              -6.9691205
+            ]
+          ]
+        ]
+      },
+      "id": "way/568079452"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/568083723",
+        "amenity": "cafe",
+        "building": "commercial",
+        "building:levels": "2",
+        "historic": "building",
+        "name": "Tekodeko Koffiehuis",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4283763,
+              -6.9689273
+            ],
+            [
+              110.4283972,
+              -6.9691797
+            ],
+            [
+              110.4285029,
+              -6.9691627
+            ],
+            [
+              110.4284733,
+              -6.9689082
+            ],
+            [
+              110.4283763,
+              -6.9689273
+            ]
+          ]
+        ]
+      },
+      "id": "way/568083723"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1327169817",
+        "abandoned:building": "industrial",
+        "building": "warehouse",
+        "building:levels": "1",
+        "historic": "building",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4266932,
+              -6.9705107
+            ],
+            [
+              110.426708,
+              -6.9705954
+            ],
+            [
+              110.4267332,
+              -6.9707393
+            ],
+            [
+              110.4268319,
+              -6.9707211
+            ],
+            [
+              110.4268195,
+              -6.970641
+            ],
+            [
+              110.4268135,
+              -6.9706024
+            ],
+            [
+              110.4267937,
+              -6.9704934
+            ],
+            [
+              110.4266932,
+              -6.9705107
+            ]
+          ]
+        ]
+      },
+      "id": "way/1327169817"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1330742933",
+        "building": "house",
+        "building:levels": "2",
+        "historic": "building",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4297571,
+              -6.9681153
+            ],
+            [
+              110.4297825,
+              -6.9681668
+            ],
+            [
+              110.4299051,
+              -6.9681087
+            ],
+            [
+              110.4298793,
+              -6.9680561
+            ],
+            [
+              110.4297571,
+              -6.9681153
+            ]
+          ]
+        ]
+      },
+      "id": "way/1330742933"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1330742934",
+        "building": "house",
+        "building:levels": "2",
+        "historic": "building",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4297825,
+              -6.9681668
+            ],
+            [
+              110.4298286,
+              -6.9682626
+            ],
+            [
+              110.4299497,
+              -6.9682052
+            ],
+            [
+              110.4299302,
+              -6.9681598
+            ],
+            [
+              110.4299051,
+              -6.9681087
+            ],
+            [
+              110.4297825,
+              -6.9681668
+            ]
+          ]
+        ]
+      },
+      "id": "way/1330742934"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1330826096",
+        "building": "warehouse",
+        "building:levels": "2",
+        "historic": "building",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4283156,
+              -6.9693928
+            ],
+            [
+              110.4283374,
+              -6.9695539
+            ],
+            [
+              110.4284505,
+              -6.9695416
+            ],
+            [
+              110.4284264,
+              -6.9693773
+            ],
+            [
+              110.4283156,
+              -6.9693928
+            ]
+          ]
+        ]
+      },
+      "id": "way/1330826096"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1330826097",
+        "abandoned:building": "house",
+        "building": "house",
+        "building:levels": "1",
+        "damaged:building": "yes",
+        "historic": "building",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4283023,
+              -6.9692943
+            ],
+            [
+              110.4283156,
+              -6.9693928
+            ],
+            [
+              110.4284264,
+              -6.9693773
+            ],
+            [
+              110.428412,
+              -6.9692762
+            ],
+            [
+              110.4283023,
+              -6.9692943
+            ]
+          ]
+        ]
+      },
+      "id": "way/1330826097"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1330829108",
+        "building": "commercial",
+        "building:levels": "2",
+        "historic": "building",
+        "roof:angle": "30",
+        "roof:shape": "hipped",
+        "shop": "vacant"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4281264,
+              -6.9688789
+            ],
+            [
+              110.4281296,
+              -6.9689594
+            ],
+            [
+              110.428341,
+              -6.9689512
+            ],
+            [
+              110.4283401,
+              -6.9689282
+            ],
+            [
+              110.4283379,
+              -6.9688708
+            ],
+            [
+              110.4281264,
+              -6.9688789
+            ]
+          ]
+        ]
+      },
+      "id": "way/1330829108"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1330829109",
+        "building": "commercial",
+        "building:levels": "2",
+        "historic": "building",
+        "roof:angle": "30",
+        "roof:shape": "hipped",
+        "shop": "vacant"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4281245,
+              -6.9687741
+            ],
+            [
+              110.4281264,
+              -6.9688789
+            ],
+            [
+              110.4283379,
+              -6.9688708
+            ],
+            [
+              110.4283315,
+              -6.9687666
+            ],
+            [
+              110.4281245,
+              -6.9687741
+            ]
+          ]
+        ]
+      },
+      "id": "way/1330829109"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1330829110",
+        "building": "commercial",
+        "building:levels": "2",
+        "historic": "building",
+        "roof:angle": "30",
+        "roof:shape": "hipped",
+        "shop": "vacant"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4281229,
+              -6.9687187
+            ],
+            [
+              110.4281245,
+              -6.9687741
+            ],
+            [
+              110.4283315,
+              -6.9687666
+            ],
+            [
+              110.4283289,
+              -6.9687112
+            ],
+            [
+              110.4281229,
+              -6.9687187
+            ]
+          ]
+        ]
+      },
+      "id": "way/1330829110"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1330829112",
+        "building": "commercial",
+        "building:levels": "2",
+        "historic": "building",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4281134,
+              -6.9684785
+            ],
+            [
+              110.4281208,
+              -6.96866
+            ],
+            [
+              110.4282298,
+              -6.968656
+            ],
+            [
+              110.4282247,
+              -6.968593
+            ],
+            [
+              110.4283481,
+              -6.9685705
+            ],
+            [
+              110.4283767,
+              -6.968564
+            ],
+            [
+              110.4283468,
+              -6.9684214
+            ],
+            [
+              110.4281134,
+              -6.9684785
+            ]
+          ]
+        ]
+      },
+      "id": "way/1330829112"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1330864052",
+        "amenity": "restaurant",
+        "building": "commercial",
+        "building:levels": "2",
+        "historic": "building",
+        "name": "Sate Dan Gule Kambing 29"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4276323,
+              -6.9684878
+            ],
+            [
+              110.42764,
+              -6.9686511
+            ],
+            [
+              110.4276983,
+              -6.9686487
+            ],
+            [
+              110.4276933,
+              -6.9684858
+            ],
+            [
+              110.4276323,
+              -6.9684878
+            ]
+          ]
+        ]
+      },
+      "id": "way/1330864052"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1330864054",
+        "amenity": "restaurant",
+        "building": "commercial",
+        "building:levels": "2",
+        "historic": "building",
+        "name": "Pringsewu Semarang",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4276118,
+              -6.9691623
+            ],
+            [
+              110.4276152,
+              -6.9692737
+            ],
+            [
+              110.4277817,
+              -6.9692702
+            ],
+            [
+              110.4277792,
+              -6.9691576
+            ],
+            [
+              110.4276118,
+              -6.9691623
+            ]
+          ]
+        ]
+      },
+      "id": "way/1330864054"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1330864055",
+        "amenity": "restaurant",
+        "building": "commercial",
+        "building:levels": "1",
+        "historic": "building",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4276,
+              -6.9689315
+            ],
+            [
+              110.42768,
+              -6.9689271
+            ],
+            [
+              110.4277306,
+              -6.9689243
+            ],
+            [
+              110.4277677,
+              -6.9689223
+            ],
+            [
+              110.4277652,
+              -6.9688782
+            ],
+            [
+              110.4277619,
+              -6.968819
+            ],
+            [
+              110.4277746,
+              -6.9688198
+            ],
+            [
+              110.4277725,
+              -6.9687721
+            ],
+            [
+              110.4277035,
+              -6.9687742
+            ],
+            [
+              110.4275942,
+              -6.9687786
+            ],
+            [
+              110.4276,
+              -6.9689315
+            ]
+          ]
+        ]
+      },
+      "id": "way/1330864055"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1330864057",
+        "building": "commercial",
+        "building:levels": "2",
+        "historic": "building",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4278719,
+              -6.9689934
+            ],
+            [
+              110.4278717,
+              -6.9691563
+            ],
+            [
+              110.4279353,
+              -6.9691564
+            ],
+            [
+              110.4279352,
+              -6.9692687
+            ],
+            [
+              110.428052,
+              -6.9692689
+            ],
+            [
+              110.4280479,
+              -6.9689898
+            ],
+            [
+              110.4278719,
+              -6.9689934
+            ]
+          ]
+        ]
+      },
+      "id": "way/1330864057"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1331410324",
+        "building": "ruin",
+        "building:levels": "1",
+        "historic": "ruins",
+        "name": "Rumah Akar"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4268229,
+              -6.9691232
+            ],
+            [
+              110.4268298,
+              -6.969281
+            ],
+            [
+              110.4269675,
+              -6.9692768
+            ],
+            [
+              110.4269603,
+              -6.9691205
+            ],
+            [
+              110.4268229,
+              -6.9691232
+            ]
+          ]
+        ]
+      },
+      "id": "way/1331410324"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1331410325",
+        "building": "ruin",
+        "building:levels": "1",
+        "historic": "ruins",
+        "name": "Rumah Akar"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4266131,
+              -6.969131
+            ],
+            [
+              110.426618,
+              -6.9692875
+            ],
+            [
+              110.4267335,
+              -6.969284
+            ],
+            [
+              110.4267261,
+              -6.9691258
+            ],
+            [
+              110.4266131,
+              -6.969131
+            ]
+          ]
+        ]
+      },
+      "id": "way/1331410325"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1331410326",
+        "building": "ruin",
+        "building:levels": "1",
+        "historic": "ruins",
+        "name": "Rumah Akar"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4267261,
+              -6.9691258
+            ],
+            [
+              110.4267335,
+              -6.969284
+            ],
+            [
+              110.4268298,
+              -6.969281
+            ],
+            [
+              110.4268229,
+              -6.9691232
+            ],
+            [
+              110.4267261,
+              -6.9691258
+            ]
+          ]
+        ]
+      },
+      "id": "way/1331410326"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1331410331",
+        "building": "commercial",
+        "building:levels": "2",
+        "historic": "building",
+        "name": "PT Jutarasa Abadi",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4267063,
+              -6.9685381
+            ],
+            [
+              110.4267081,
+              -6.968555
+            ],
+            [
+              110.4267208,
+              -6.9686701
+            ],
+            [
+              110.4267943,
+              -6.96866
+            ],
+            [
+              110.4267839,
+              -6.9685284
+            ],
+            [
+              110.4267063,
+              -6.9685381
+            ]
+          ]
+        ]
+      },
+      "id": "way/1331410331"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1331410332",
+        "building": "commercial",
+        "building:levels": "2",
+        "historic": "building",
+        "name": "PT Jutarasa Abadi",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4267943,
+              -6.96866
+            ],
+            [
+              110.4268031,
+              -6.9688266
+            ],
+            [
+              110.4268784,
+              -6.9688269
+            ],
+            [
+              110.4268781,
+              -6.9688154
+            ],
+            [
+              110.4268699,
+              -6.9686541
+            ],
+            [
+              110.4267943,
+              -6.96866
+            ]
+          ]
+        ]
+      },
+      "id": "way/1331410332"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1331410333",
+        "building": "commercial",
+        "building:levels": "2",
+        "historic": "building",
+        "name": "PT Jutarasa Abadi",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4267208,
+              -6.9686701
+            ],
+            [
+              110.4267249,
+              -6.9686983
+            ],
+            [
+              110.4267442,
+              -6.9688292
+            ],
+            [
+              110.4268031,
+              -6.9688266
+            ],
+            [
+              110.4267943,
+              -6.96866
+            ],
+            [
+              110.4267208,
+              -6.9686701
+            ]
+          ]
+        ]
+      },
+      "id": "way/1331410333"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1331410334",
+        "building": "commercial",
+        "building:levels": "2",
+        "historic": "building",
+        "name": "PT Jutarasa Abadi",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4265999,
+              -6.9685693
+            ],
+            [
+              110.4266047,
+              -6.9688617
+            ],
+            [
+              110.4266662,
+              -6.9688599
+            ],
+            [
+              110.4266697,
+              -6.9687044
+            ],
+            [
+              110.4267249,
+              -6.9686983
+            ],
+            [
+              110.4267208,
+              -6.9686701
+            ],
+            [
+              110.4267081,
+              -6.968555
+            ],
+            [
+              110.4265999,
+              -6.9685693
+            ]
+          ]
+        ]
+      },
+      "id": "way/1331410334"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1331422175",
+        "amenity": "cafe",
+        "building": "commercial",
+        "building:levels": "2",
+        "historic": "building",
+        "name": "Hero Cofee Shop",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4272502,
+              -6.9695224
+            ],
+            [
+              110.4272541,
+              -6.9697018
+            ],
+            [
+              110.4273747,
+              -6.9696946
+            ],
+            [
+              110.4273701,
+              -6.9695393
+            ],
+            [
+              110.4273697,
+              -6.9695207
+            ],
+            [
+              110.4272502,
+              -6.9695224
+            ]
+          ]
+        ]
+      },
+      "id": "way/1331422175"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1331422176",
+        "abandoned:building": "retail",
+        "building": "yes",
+        "building:levels": "2",
+        "historic": "building",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4271501,
+              -6.9693512
+            ],
+            [
+              110.4271509,
+              -6.9694457
+            ],
+            [
+              110.4271516,
+              -6.9695243
+            ],
+            [
+              110.4272502,
+              -6.9695224
+            ],
+            [
+              110.427248,
+              -6.9693498
+            ],
+            [
+              110.4271501,
+              -6.9693512
+            ]
+          ]
+        ]
+      },
+      "id": "way/1331422176"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1331422177",
+        "abandoned:building": "retail",
+        "building": "commercial",
+        "building:levels": "2",
+        "historic": "building",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4269592,
+              -6.9693569
+            ],
+            [
+              110.4269619,
+              -6.9694497
+            ],
+            [
+              110.4271315,
+              -6.9694481
+            ],
+            [
+              110.4271316,
+              -6.969601
+            ],
+            [
+              110.4271543,
+              -6.9696002
+            ],
+            [
+              110.4271516,
+              -6.9695243
+            ],
+            [
+              110.4271509,
+              -6.9694457
+            ],
+            [
+              110.4271501,
+              -6.9693512
+            ],
+            [
+              110.4269592,
+              -6.9693569
+            ]
+          ]
+        ]
+      },
+      "id": "way/1331422177"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1331422178",
+        "abandoned:building": "retail",
+        "building": "commercial",
+        "building:levels": "2",
+        "historic": "building",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4269619,
+              -6.9694497
+            ],
+            [
+              110.4269644,
+              -6.9695383
+            ],
+            [
+              110.4269664,
+              -6.9696072
+            ],
+            [
+              110.4271316,
+              -6.969601
+            ],
+            [
+              110.4271315,
+              -6.9694481
+            ],
+            [
+              110.4269619,
+              -6.9694497
+            ]
+          ]
+        ]
+      },
+      "id": "way/1331422178"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1331422179",
+        "abandoned:building": "retail",
+        "building": "commercial",
+        "building:levels": "2",
+        "historic": "building",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4269664,
+              -6.9696072
+            ],
+            [
+              110.4269716,
+              -6.9697145
+            ],
+            [
+              110.4271583,
+              -6.9697064
+            ],
+            [
+              110.4271543,
+              -6.9696002
+            ],
+            [
+              110.4271316,
+              -6.969601
+            ],
+            [
+              110.4269664,
+              -6.9696072
+            ]
+          ]
+        ]
+      },
+      "id": "way/1331422179"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1331422182",
+        "building": "commercial",
+        "building:levels": "2",
+        "historic": "building",
+        "name": "Soesmans Kantoor",
+        "roof:angle": "30",
+        "roof:shape": "hipped",
+        "shop": "vacant"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4268052,
+              -6.9693644
+            ],
+            [
+              110.4268149,
+              -6.9695436
+            ],
+            [
+              110.4268849,
+              -6.9695401
+            ],
+            [
+              110.4268798,
+              -6.9693593
+            ],
+            [
+              110.4268052,
+              -6.9693644
+            ]
+          ]
+        ]
+      },
+      "id": "way/1331422182"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1331422183",
+        "building": "commercial",
+        "building:levels": "2",
+        "historic": "building",
+        "name": "Soesmans Kantoor",
+        "roof:angle": "30",
+        "roof:shape": "hipped",
+        "shop": "vacant"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4267324,
+              -6.9693683
+            ],
+            [
+              110.426742,
+              -6.9695475
+            ],
+            [
+              110.4268149,
+              -6.9695436
+            ],
+            [
+              110.4268052,
+              -6.9693644
+            ],
+            [
+              110.4267324,
+              -6.9693683
+            ]
+          ]
+        ]
+      },
+      "id": "way/1331422183"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1331422184",
+        "amenity": "arts_centre",
+        "building": "yes",
+        "building:levels": "2",
+        "historic": "building",
+        "name": "Soesmans Kantoor",
+        "roof:angle": "30",
+        "roof:shape": "hipped",
+        "shop": "vacant"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4266487,
+              -6.9693737
+            ],
+            [
+              110.4265899,
+              -6.9694258
+            ],
+            [
+              110.4265959,
+              -6.9695533
+            ],
+            [
+              110.426742,
+              -6.9695475
+            ],
+            [
+              110.4267324,
+              -6.9693683
+            ],
+            [
+              110.4266487,
+              -6.9693737
+            ]
+          ]
+        ]
+      },
+      "id": "way/1331422184"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1331422185",
+        "amenity": "arts_centre",
+        "building": "yes",
+        "building:levels": "2",
+        "historic": "building",
+        "name": "Monod",
+        "roof:angle": "30",
+        "roof:shape": "hipped",
+        "shop": "vacant"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4263927,
+              -6.9694522
+            ],
+            [
+              110.4264102,
+              -6.9695719
+            ],
+            [
+              110.4264139,
+              -6.9696128
+            ],
+            [
+              110.4264274,
+              -6.969736
+            ],
+            [
+              110.4264317,
+              -6.9697761
+            ],
+            [
+              110.426584,
+              -6.9697599
+            ],
+            [
+              110.4265487,
+              -6.9694314
+            ],
+            [
+              110.4263927,
+              -6.9694522
+            ]
+          ]
+        ]
+      },
+      "id": "way/1331422185"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1331422188",
+        "amenity": "bank",
+        "brand": "Bank Mandiri",
+        "brand:wikidata": "Q806639",
+        "building": "commercial",
+        "building:levels": "2",
+        "historic": "building",
+        "name": "Bank Mandiri",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4261958,
+              -6.9690259
+            ],
+            [
+              110.4262293,
+              -6.969245
+            ],
+            [
+              110.4263359,
+              -6.9692279
+            ],
+            [
+              110.4262997,
+              -6.9690166
+            ],
+            [
+              110.4261958,
+              -6.9690259
+            ]
+          ]
+        ]
+      },
+      "id": "way/1331422188"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1331422189",
+        "amenity": "bank",
+        "brand": "CIMB Niaga",
+        "brand:wikidata": "Q5011747",
+        "building": "commercial",
+        "building:levels": "1",
+        "historic": "building",
+        "name": "CIMB Niaga",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.425855,
+              -6.9694486
+            ],
+            [
+              110.4260268,
+              -6.9694144
+            ],
+            [
+              110.4260054,
+              -6.9692905
+            ],
+            [
+              110.4258989,
+              -6.9693136
+            ],
+            [
+              110.4258285,
+              -6.9693288
+            ],
+            [
+              110.425855,
+              -6.9694486
+            ]
+          ]
+        ]
+      },
+      "id": "way/1331422189"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1331422190",
+        "amenity": "bank",
+        "brand": "CIMB Niaga",
+        "brand:wikidata": "Q5011747",
+        "building": "commercial",
+        "building:levels": "1",
+        "historic": "building",
+        "name": "CIMB Niaga",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4257422,
+              -6.9692195
+            ],
+            [
+              110.4258005,
+              -6.9693385
+            ],
+            [
+              110.4258956,
+              -6.9692926
+            ],
+            [
+              110.4258478,
+              -6.9691949
+            ],
+            [
+              110.4258373,
+              -6.9691736
+            ],
+            [
+              110.4257422,
+              -6.9692195
+            ]
+          ]
+        ]
+      },
+      "id": "way/1331422190"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1331422193",
+        "access:roof": "no",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Letjen Suprapto no.3",
+        "amenity": "arts_centre",
+        "backup_generator": "yes",
+        "building": "yes",
+        "building:condition": "good",
+        "building:floor": "ceramics",
+        "building:levels": "1",
+        "building:material": "brick",
+        "building:roof": "tin",
+        "historic": "building",
+        "name": "Miwiti Space",
+        "roof:angle": "30",
+        "roof:shape": "hipped",
+        "shop": "vacant"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.42593,
+              -6.9688453
+            ],
+            [
+              110.42596,
+              -6.9689909
+            ],
+            [
+              110.4261858,
+              -6.9689448
+            ],
+            [
+              110.4261764,
+              -6.968889
+            ],
+            [
+              110.4261599,
+              -6.9687987
+            ],
+            [
+              110.4261157,
+              -6.9688077
+            ],
+            [
+              110.42593,
+              -6.9688453
+            ]
+          ]
+        ]
+      },
+      "id": "way/1331422193"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1334490070",
+        "abandoned:building": "industrial",
+        "building": "warehouse",
+        "building:levels": "1",
+        "historic": "building",
+        "roof:angle": "30",
+        "roof:shape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4267857,
+              -6.9704474
+            ],
+            [
+              110.4267937,
+              -6.9704934
+            ],
+            [
+              110.4268135,
+              -6.9706024
+            ],
+            [
+              110.4269022,
+              -6.9705916
+            ],
+            [
+              110.426917,
+              -6.9707076
+            ],
+            [
+              110.4269833,
+              -6.9706971
+            ],
+            [
+              110.4269398,
+              -6.970424
+            ],
+            [
+              110.4267857,
+              -6.9704474
+            ]
+          ]
+        ]
+      },
+      "id": "way/1334490070"
+    }
+  ]
+}
